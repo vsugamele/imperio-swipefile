@@ -3913,6 +3913,18 @@
     {
       "source": "/designerlab-skill-lab/:path*",
       "destination": "/sites/designerlab-skill-lab/:path*"
+    },
+    {
+      "source": "/nome-chiclete-bifi",
+      "destination": "/sites/nome-chiclete-bifi/index.html"
+    },
+    {
+      "source": "/nome-chiclete-bifi/",
+      "destination": "/sites/nome-chiclete-bifi/index.html"
+    },
+    {
+      "source": "/nome-chiclete-bifi/:path*",
+      "destination": "/sites/nome-chiclete-bifi/:path*"
     }
   ]
 }
