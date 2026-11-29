@@ -6,20 +6,7 @@
 <!-- Contador de VISITANTE ÚNICO (beacon leve → Firestore). sid persiste em localStorage:
      a mesma pessoa mantém o mesmo sid, o servidor dedupa por sid+dia = 1 visitante/dia
      (não page views). Dispara ANTES de tudo, pega o bounce rápido. Fire-and-forget, ~0ms. -->
-<script src="https://connect.facebook.net/signals/config/1029662539071747?v=2.9.441&amp;r=stable&amp;domain=combo.brandsdecoded.com.br&amp;hme=abf59d235177e3601acac6035d7c2a28fadbda4b0c64009bc203ceed9fa8bb90&amp;ex_m=119%2C243%2C172%2C27%2C82%2C83%2C163%2C78%2C77%2C11%2C182%2C102%2C20%2C154%2C142%2C46%2C85%2C90%2C184%2C111%2C150%2C177%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C116%2C162%2C72%2C186%2C110%2C185%2C212%2C264%2C37%2C84%2C284%2C283%2C282%2C14%2C25%2C28%2C40%2C62%2C118%2C68%2C10%2C73%2C112%2C113%2C114%2C120%2C145%2C38%2C36%2C147%2C148%2C149%2C144%2C143%2C173%2C86%2C176%2C174%2C175%2C57%2C69%2C67%2C138%2C19%2C180%2C52%2C335%2C336%2C337%2C334%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C164%2C87%2C127%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C125%2C161%2C165%2C53%2C126%2C29%2C26%2C134%2C79%2C43%2C167%2C166%2C168%2C158%2C156%2C30%2C42%2C66%2C124%2C179%2C80%2C21%2C129%2C93%2C76%2C23%2C97%2C98%2C131%2C96%2C152%2C151%2C155%2C109%2C178%2C181%2C41%2C351%2C353%2C374%2C257%2C239%2C70%2C240%2C238%2C377%2C368%2C59%2C258%2C122%2C146%2C92%2C136%2C61%2C54%2C56%2C128%2C135%2C141%2C140%2C65%2C74%2C169%2C88%2C89%2C130%2C44%2C39%2C60%2C63%2C115%2C183%2C1%2C139%2C16%2C137%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C133%2C101%2C100%2C188%2C189%2C106%2C107%2C9%2C117%2C187%2C58%2C159%2C99%2C91%2C81%2C132%2C121%2C170%2C50%2C160%2C0%2C94%2C153%2C157%2C171%2C45%2C123%2C13%2C190" async=""></script><script type="text/javascript" async="" src="https://load.tda.brandsdecoded.com.br/6pkbbegzzff/c?7307c19d=L2d0YWcvanM%2FaWQ9Ry1URFlHMzRFMVhOJmN4PWMmZ3RtPTRlNmJoMQ%3D%3D"></script><script async="" src="https://load.tda.brandsdecoded.com.br/6pkbbegzzff.js?d1jwre=DwJHPTMoTzVePCBCIDQzRBBbSFRWQwYMWwQIGwkBEQYDBRUeAgFMAQkLVBgV"></script><script>(function(){try{var p=new URLSearchParams(location.search);var sid;try{sid=localStorage.getItem('_vsid');if(!sid){sid=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random());localStorage.setItem('_vsid',sid);}}catch(e){sid=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random());}
-/* O Instagram/Chrome PRE-CARREGAM a pagina do anuncio pra quem so viu o feed e
-   nunca clicou (medido em 11/08/2026: contador ~2x acima de GA4 e do pixel do
-   Meta, que filtram isso de fabrica). Pagina nascida oculta/pre-render manda so
-   o marcador ph:1 (vira o contador `fantasmas`, nao conta visita) e o beacon
-   real fica adiado pra quando a pagina for exibida de verdade. Quem nunca ve a
-   pagina nunca vira visitante. */
-var manda=function(extra){try{var b={r:"combo-ultra-ab",c:p.get("utm_source")||"direto",m:p.get("utm_medium")||"",cp:p.get("utm_campaign")||"",ct:p.get("utm_content")||"",fb:p.get("fbclid")||"",ref:(document.referrer||"").slice(0,120),sid:sid,t:Date.now()};if(extra){for(var k in extra){b[k]=extra[k];}}if(navigator.sendBeacon){navigator.sendBeacon("/v",new Blob([JSON.stringify(b)],{type:"application/json"}));}}catch(e){}};
-var oculta=(document.prerendering===true)||document.visibilityState==="hidden";
-if(!oculta){manda();}
-else{manda({ph:1});var ja=false;var ativou=function(){if(ja){return;}ja=true;manda({pf:1});};
-if(document.prerendering===true){document.addEventListener("prerenderingchange",ativou,{once:true});}
-document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible"){ativou();}});}
-}catch(e){}})();</script>
+
 <meta name="robots" content="noindex,nofollow">
 <title>Black Vitalícia · Combo ULTRA · BrandsDecoded</title>
 <meta name="description" content="Os 11 produtos da BrandsDecoded num combo só: Máquina de carrosséis, Reels com Claude, IAs de negócio e mentoria ao vivo. Até 30/11.">
@@ -985,191 +972,9 @@ img::selection,video::selection{background:transparent}
 .demo-maq{border-color:var(--line);box-shadow:var(--sh)}
 @media (min-width:1024px){.demo-maq{max-width:1080px}}
 </style>
-    <!-- Google Tag Manager -->
-    <script>
-    (function(w,d,s,l,i){
-      w[l]=w[l]||[];
-      w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
-      function loadGtm(){
-        if(w.__bdGtmLoaded) return;
-        w.__bdGtmLoaded = true;
-        var f=d.getElementsByTagName(s)[0],j=d.createElement(s);
-        j.async=true;
-        j.src="https://load.tda.brandsdecoded.com.br/6pkbbegzzff.js?"+i;
-        f.parentNode.insertBefore(j,f);
-      }
-      ['pointerdown','keydown','scroll'].forEach(function(evt){
-        w.addEventListener(evt,loadGtm,{once:true,passive:true});
-      });
-      function queueGtm(){
-        var run=function(){
-          if('requestIdleCallback' in w) w.requestIdleCallback(loadGtm,{timeout:1800});
-          else setTimeout(loadGtm,900);
-        };
-        if(d.readyState === 'complete') setTimeout(run,3600);
-        else w.addEventListener('load',function(){setTimeout(run,3600);},{once:true});
-      }
-      queueGtm();
-    })(window,document,'script','dataLayer','d1jwre=DwJHPTMoTzVePCBCIDQzRBBbSFRWQwYMWwQIGwkBEQYDBRUeAgFMAQkLVBgV');
-    </script>
-    <!-- End Google Tag Manager -->
+    
 
-    <!-- UTM & Tracking Script -->
-    <script>
-    (function() {
-      var key = "unique_index";
-      var expirationDays = 400;
-      function getCookie(name) {
-        var match = document.cookie.match(new RegExp("(^| )" + name + "=([^;]+)"));
-        return match ? match[2] : null;
-      }
-      var eventId = localStorage.getItem(key) || getCookie(key);
-      if (!eventId) {
-        eventId = Date.now() + "_" + Math.floor(Math.random() * 100000);
-        localStorage.setItem(key, eventId);
-        var date = new Date();
-        date.setTime(date.getTime() + (expirationDays * 24 * 60 * 60 * 1000));
-        document.cookie = key + "=" + eventId + "; expires=" + date.toUTCString() + "; path=/; SameSite=None; Secure";
-      }
-      // ID da TENTATIVA de checkout, so pro SCK (corrigido 2026-07-20).
-      // O eventId acima identifica o VISITANTE (400 dias) e continua indo no xcod - serve pra
-      // reconhecer quem volta. Mas ele nao serve como SCK por tres motivos:
-      //   1. a Hotmart limita o SCK a 30 caracteres e o antigo mandava as 5 UTMs concatenadas
-      //      com "|" (57 a 85 chars no trafego real) - estourava sempre e o valor chegava cortado;
-      //   2. underscore nao e aceito no codigo da Hotmart, e Date.now()+"_"+random tem um;
-      //   3. persistindo 400 dias, quem visita 3x e compra na 3a manda o MESMO valor nas tres -
-      //      impossivel saber qual clique fechou a venda.
-      // Aqui: valor novo por carregamento, 25 chars, [a-z0-9] apenas. As UTMs NAO se perdem:
-      // seguem como parametros normais na URL do checkout (o loop de allParams abaixo) e no xcod.
-      var attemptId = "c";
-      for (var _i = 0; _i < 24; _i++) {
-        attemptId += "0123456789abcdef".charAt(Math.floor(Math.random() * 16));
-      }
-      window.__COMBO_CHECKOUT_ATTEMPT_ID__ = attemptId;
-      var UTM_KEYS = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
-      var META_ID_KEYS = ['campaign_id','adset_id','ad_id','creative_id'];
-      var EXTRA_KEYS = ['gclid','fbclid','wbraid','gbraid'];
-      var ALL_KEYS = UTM_KEYS.concat(META_ID_KEYS, EXTRA_KEYS);
-      function extractParams() {
-        var params = {};
-        var query = new URLSearchParams(window.location.search);
-        for (var i = 0; i < ALL_KEYS.length; i++) {
-          var keyName = ALL_KEYS[i];
-          if (query.has(keyName)) {
-            params[keyName] = query.get(keyName) || "";
-          }
-        }
-        return params;
-      }
-      var allParams = extractParams();
-      // So preenche utm_term com o eventId quando a campanha NAO mandou um. Antes sobrescrevia
-      // sempre, apagando o utm_term real do anuncio nos relatorios da Hotmart.
-      if (!allParams['utm_term']) allParams['utm_term'] = eventId;
-      // SCK = so o ID da tentativa (25 chars, dentro do limite de 30 da Hotmart).
-      // A campanha continua identificavel: utm_* vao inteiras na URL do checkout logo abaixo.
-      var sckValue = attemptId;
-      // Registro proprio da tentativa para reconciliar depois com purchase.origin.sck.
-      // Inerte sem endpoint configurado. sendBeacon e fire-and-forget: falha de medicao
-      // nunca atrasa, cancela ou modifica a ida ao checkout.
-      var attemptEndpoint = "https://combo.brandsdecoded.com.br/__tracking/checkout-attempt";
-      var attemptSent = false;
-      function recordCheckoutAttempt() {
-        if (!attemptEndpoint || attemptSent) return;
-        try {
-          var v = window.__COMBO_VARIANT__ || {};
-          var payload = {
-            sck: attemptId,
-            // O MESMO valor que vai no xcod da URL do checkout. E por ele que a
-            // venda volta a ser ligada a esta pagina: o sck nao esta chegando na
-            // Hotmart (4 validos em 144 compras), o xcod chega em 95%. Ver o
-            // comentario em functions/checkout-attempts/attempt.js.
-            event_id: eventId,
-            occurred_at: new Date().toISOString(),
-            landing_variant: v.id || "",
-            route: v.route || "",
-            utm_source: allParams.utm_source || "",
-            utm_medium: allParams.utm_medium || "",
-            utm_campaign: allParams.utm_campaign || "",
-            utm_content: allParams.utm_content || "",
-            utm_term: allParams.utm_term || "",
-            campaign_id: allParams.campaign_id || "",
-            adset_id: allParams.adset_id || "",
-            ad_id: allParams.ad_id || "",
-            creative_id: allParams.creative_id || ""
-          };
-          var body = JSON.stringify(payload);
-          if (navigator.sendBeacon) {
-            attemptSent = navigator.sendBeacon(
-              attemptEndpoint,
-              new Blob([body], {type:"application/json"})
-            );
-          }
-          if (!attemptSent) {
-            attemptSent = true;
-            fetch(attemptEndpoint, {
-              method:"POST",
-              headers:{"Content-Type":"application/json"},
-              body:body,
-              keepalive:true,
-              credentials:"omit"
-            }).catch(function(){});
-          }
-        } catch(e) {}
-      }
-      addEventListener("click", function(e) {
-        var a = e.target && e.target.closest && e.target.closest('a[href*="pay.hotmart.com"]');
-        if (a) recordCheckoutAttempt();
-      }, {capture:true, passive:true});
-      function isHotmart(hostname) {
-        hostname = String(hostname || '').toLowerCase().replace(/\.$/, '');
-        return hostname === 'hotmart.com' || hostname.endsWith('.hotmart.com');
-      }
-      function decorateUrl(url) {
-        try {
-          var newUrl = new URL(url);
-          if (!isHotmart(newUrl.hostname)) return url;
-          newUrl.searchParams.set('xcod', eventId);
-          newUrl.searchParams.set('sck', sckValue);
-          for (var k in allParams) {
-            if (!newUrl.searchParams.has(k)) {
-              newUrl.searchParams.set(k, allParams[k]);
-            }
-          }
-          return newUrl.toString();
-        } catch(e) {
-          return url;
-        }
-      }
-      var originalOpen = window.open;
-      window.open = function(url, name, specs) {
-        return originalOpen.call(window, decorateUrl(url), name, specs);
-      };
-      var originalAssign = window.location.assign;
-      window.location.assign = function(url) {
-        originalAssign.call(window.location, decorateUrl(url));
-      };
-      function updateLinks() {
-        var links = document.querySelectorAll('a');
-        for (var i = 0; i < links.length; i++) {
-          var link = links[i];
-          if (link.href) {
-            try {
-              var urlObj = new URL(link.href);
-              if (isHotmart(urlObj.hostname)) {
-                link.href = decorateUrl(link.href);
-              }
-            } catch(e) {}
-          }
-        }
-      }
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', updateLinks);
-      } else {
-        updateLinks();
-      }
-    })();
-    </script>
-    <!-- End UTM & Tracking Script -->
+    
 <script>window.__COMBO_VARIANT__={"id":"ultra-ab","route":"combo-ultra-ab","pageUrl":"https://combo.brandsdecoded.com.br/combo-ultra-black"};</script>
 
 <style>.vsl-box vturb-smartplayer{align-self:stretch;justify-self:stretch}
@@ -1362,7 +1167,7 @@ img::selection,video::selection{background:transparent}
 <noscript><style>#ld{display:none}
 </style></noscript>
 <script>(function(){var l=document.getElementById('ld'),done=false;function hide(){if(done)return;done=true;l.classList.add('fora')}setTimeout(hide,900);var ready=new Promise(function(r){document.readyState!=='loading'?r():document.addEventListener('DOMContentLoaded',r)});Promise.all([ready,document.fonts?document.fonts.ready:0]).then(function(){requestAnimationFrame(hide)});addEventListener('pageshow',function(e){if(e.persisted){done=false;hide()}});addEventListener('beforeunload',function(){l.classList.remove('fora');done=false});})();</script>
-<noscript><iframe src="https://load.tda.brandsdecoded.com.br/ns.html?id=GTM-W8ZZ8GQQ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
 
 <div class="topbar" role="note"><span class="bf">Black Friday</span><span class="dot"></span><span>termina em</span><span class="cd" id="cd" aria-label="Tempo até 30/11"><span data-u="d">03d</span><span data-u="h">10h</span><span data-u="m">45m</span><span data-u="s">48s</span></span></div>
 
@@ -1571,7 +1376,7 @@ img::selection,video::selection{background:transparent}
     <p class="kicker"><b>02</b><i>/</i>Ferramentas · Lançamento</p>
     <h2 style="margin-top:0">Veja tudo o que o Reels com Claude <span class="hl-t">faz por você.</span></h2>
     <p class="lead" style="margin-top:12px;font-size:15.5px">Vídeos que a gente editou aqui na BrandsDecoded com o Reels com Claude.</p>
-    <div class="trilho" id="tr-estilos" style="margin-top:22px"><figure class="reel"><div class="tela"><span class="tag-v">Edição automática</span><video src="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-auto.mp4" poster="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-auto.webp" muted="" loop="" playsinline="" preload="none"></video></div><figcaption class="ct"><h4>Edição automática</h4><p>Cortes, legendas e destaques no ritmo da fala, sem abrir um editor.</p></figcaption></figure><figure class="reel"><div class="tela"><span class="tag-v">Tela dividida</span><video src="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-dividida.mp4" poster="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-dividida.webp" muted="" loop="" playsinline="" preload="none"></video></div><figcaption class="ct"><h4>Tela dividida</h4><p>Você fala embaixo e as provas aparecem em cima, no ritmo da fala.</p></figcaption></figure><figure class="reel"><div class="tela"><span class="tag-v">Cards</span><video src="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-cards.mp4" poster="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-cards.webp" muted="" loop="" playsinline="" preload="none"></video></div><figcaption class="ct"><h4>Cards na tela</h4><p>Listas e comparações entram junto com o que você está falando.</p></figcaption></figure><figure class="reel"><div class="tela"><span class="tag-v">Sem gravar</span><video src="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion3/animacoes-mix.mp4" poster="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion3/animacoes-mix.webp" muted="" loop="" playsinline="" preload="none"></video></div><figcaption class="ct"><h4>Animações</h4><p>Não precisa nem gravar: o vídeo sai só a partir do texto escrito.</p></figcaption></figure><figure class="reel"><div class="tela"><span class="tag-v">Podcast</span><video src="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-podcast.mp4" poster="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-podcast.webp" muted="" loop="" playsinline="" preload="none"></video></div><figcaption class="ct"><h4>Edição estilo podcast</h4><p>Cara de podcast, com legenda e imagens de apoio.</p></figcaption></figure><figure class="reel"><div class="tela"><span class="tag-v">Animação <b>3D</b></span><video data-lista="/combo-ultra-black/assets/combo/tpl2/ed-3d.mp4|3D,/combo-ultra-black/assets/combo/motion2/chapado.mp4|2D,/combo-ultra-black/assets/combo/motion2/render3d.mp4|3D,/combo-ultra-black/assets/combo/motion2/desenhado.mp4|2D,/combo-ultra-black/assets/combo/motion2/iso-mg.mp4|3D,/combo-ultra-black/assets/combo/motion2/boneco.mp4|2D,/combo-ultra-black/assets/combo/motion2/liquido.mp4|3D,/combo-ultra-black/assets/combo/motion2/bauhaus.mp4|2D,/combo-ultra-black/assets/combo/motion2/vidro.mp4|3D,/combo-ultra-black/assets/combo/motion2/morph.mp4|2D" src="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-3d.mp4" poster="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-3d.webp" muted="" playsinline="" preload="none"></video></div><figcaption class="ct"><h4>Animações em 2D e 3D</h4><p>Um anúncio inteiro em animação, em 2D ou 3D, sem ninguém na câmera.</p></figcaption></figure></div>
+    <div class="trilho" id="tr-estilos" style="margin-top:22px"><figure class="reel"><div class="tela"><span class="tag-v">Edição automática</span><video src="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-auto.mp4" poster="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-auto.webp" muted="" loop="" playsinline="" preload="none"></video></div><figcaption class="ct"><h4>Edição automática</h4><p>Cortes, legendas e destaques no ritmo da fala, sem abrir um editor.</p></figcaption></figure><figure class="reel"><div class="tela"><span class="tag-v">Tela dividida</span><video src="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-dividida.mp4" poster="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-dividida.webp" muted="" loop="" playsinline="" preload="none"></video></div><figcaption class="ct"><h4>Tela dividida</h4><p>Você fala embaixo e as provas aparecem em cima, no ritmo da fala.</p></figcaption></figure><figure class="reel"><div class="tela"><span class="tag-v">Cards</span><video src="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-cards.mp4" poster="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-cards.webp" muted="" loop="" playsinline="" preload="none"></video></div><figcaption class="ct"><h4>Cards na tela</h4><p>Listas e comparações entram junto com o que você está falando.</p></figcaption></figure><figure class="reel"><div class="tela"><span class="tag-v">Sem gravar</span><video src="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion3/animacoes-mix.mp4" poster="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion3/animacoes-mix.webp" muted="" loop="" playsinline="" preload="none"></video></div><figcaption class="ct"><h4>Animações</h4><p>Não precisa nem gravar: o vídeo sai só a partir do texto escrito.</p></figcaption></figure><figure class="reel"><div class="tela"><span class="tag-v">Podcast</span><video src="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-podcast.mp4" poster="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-podcast.webp" muted="" loop="" playsinline="" preload="none"></video></div><figcaption class="ct"><h4>Edição estilo podcast</h4><p>Cara de podcast, com legenda e imagens de apoio.</p></figcaption></figure><figure class="reel"><div class="tela"><span class="tag-v">Animação <b>3D</b></span><video data-lista="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-3d.mp4|3D,https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion2/chapado.mp4|2D,https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion2/render3d.mp4|3D,https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion2/desenhado.mp4|2D,https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion2/iso-mg.mp4|3D,https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion2/boneco.mp4|2D,https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion2/liquido.mp4|3D,https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion2/bauhaus.mp4|2D,https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion2/vidro.mp4|3D,https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/motion2/morph.mp4|2D" src="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-3d.mp4" poster="https://combo.brandsdecoded.com.br/combo-ultra-black/assets/combo/tpl2/ed-3d.webp" muted="" playsinline="" preload="none"></video></div><figcaption class="ct"><h4>Animações em 2D e 3D</h4><p>Um anúncio inteiro em animação, em 2D ou 3D, sem ninguém na câmera.</p></figcaption></figure></div>
     <div class="trilho-nav" data-trilho="tr-estilos"><div class="trilho-bar"><i style="width: 16.6667%; transform: translateX(0%);"></i></div><button class="seta" data-dir="-1" aria-label="Anterior" disabled=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H5M11 6l-6 6 6 6"></path></svg></button><button class="seta cheia" data-dir="1" aria-label="Próximo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></button></div>
 
     <div class="bf-box">
@@ -1967,13 +1772,9 @@ document.querySelectorAll('.bib-abrir').forEach(b=>b.addEventListener('click',()
 </script>
 
 
-<video aria-hidden="true" tabindex="-1" src="https://cdn.converteai.net/1.mp4" playsinline="" style="position: fixed; top: -1px; left: -1px; width: 1px; height: 1px; pointer-events: none; z-index: 9; background-color: transparent; display: block; object-fit: fill;" data-imp-reveal="up"></video><script type="text/javascript" id="" charset="">(function(){function l(b){return(b=document.cookie.match(new RegExp("(^| )"+b+"\x3d([^;]+)")))?b[2]:null}function g(b,m,e){var f=new Date;f.setTime(f.getTime()+e*24*60*60*1E3);e="expires\x3d"+f.toUTCString();document.cookie=b+"\x3d"+m+"; "+e+"; path\x3d/; domain\x3d"+n+"; SameSite\x3dNone; Secure"}var a="unique_index",h=Date.now()+"_"+Math.floor(Math.random()*1E5),n=location.hostname,k=400,c=localStorage.getItem(a),d=l(a);!c&&d?localStorage.setItem(a,d):c&&!d?g(a,c,k):c||d||(localStorage.setItem(a,
-h),g(a,h,k))})();</script><script type="text/javascript" id="" charset="">(function(){function n(b){return(b=document.cookie.match(new RegExp("(^| )"+b+"\x3d([^;]+)")))?b[2]:null}function p(){var b={},c=window.location.search;if(!c)return b;c=c.substring(1).split("\x26");for(var a=0;a<c.length;a++){var d=c[a].split("\x3d");if(d.length===2){var e=d[0];d=decodeURIComponent(d[1]);q.indexOf(e)>-1&&(b[e]=d)}}return b}function r(){for(var b=document.querySelectorAll("a"),c=0;c<b.length;c++){var a=b[c];if(a.href&&a.href.indexOf("hotmart.com")>-1){var d=a;a:{var e=void 0;a=a.href;
-try{var g=new URL(a);if(!(g.hostname.indexOf("hotmart.com")>-1)){var h=a;break a}l&&g.searchParams.set("xcod",l);g.searchParams.set("sck",t);for(e in f)g.searchParams.has(e)||g.searchParams.set(e,f[e]);h=g.toString();break a}catch(w){h=a;break a}h=void 0}d.href=h}}}function m(){for(var b=localStorage.getItem(k)||n(k)||l,c=document.querySelectorAll('#compra input[name\x3d"xcod"]'),a=0;a<c.length;a++)c[a].value=b}var k="unique_index",l=localStorage.getItem(k)||n(k)||"",u=["utm_source","utm_medium",
-"utm_campaign","utm_content","utm_term"],v=["gclid","fbclid","wbraid","gbraid"],q=u.concat(v),f=p(),t=[f.utm_source||"",f.utm_medium||"",f.utm_campaign||"",f.utm_content||"",f.utm_term||""].join("|");r();m();document.addEventListener("submit",m,!0);document.addEventListener("click",m,!0)})();</script><iframe height="0" width="0" style="display: none; visibility: hidden;"></iframe><script type="text/javascript" id="" charset="">(function(){if(!window.__tfListenersAttached){window.__tfListenersAttached=!0;var b="R5HAMQt1",c=!1,d=!1;window.addEventListener("message",function(a){if(a.origin&&a.origin.indexOf("typeform.com")!==-1&&(a=a.data)){if(typeof a==="string")try{a=JSON.parse(a)}catch(e){return}!(a=a.typeform&&a.typeform.type?a.typeform:a)||!a.type||a.formId&&a.formId!==b||((window.dataLayer=window.dataLayer||[],a.type!=="form-started"||c)?a.type!=="form-submit"||d||(d=!0,window.dataLayer.push({event:"typeform_submit",
-typeform_response_id:a.responseId||a.response_id||"",typeform_form_id:a.formId||b})):(c=!0,window.dataLayer.push({event:"typeform_firstinteraction",typeform_response_id:a.responseId||"",typeform_form_id:a.formId||b})))}})}})();</script>
+
   <script>
-    window.__IMPERIO_SITE_META__ = {"slug":"black-vitalicia-combo-ultra-brandsdecode","title":"Black Vitalícia · Combo ULTRA · BrandsDecoded","originalUrl":"https://combo.brandsdecoded.com.br/combo-claude-ads","githubUrl":"https://github.com/vsugamele/imperio-swipefile/tree/main/sites/black-vitalicia-combo-ultra-brandsdecode","mode":"live-dom-clone","dissection":{"copy":{},"pagina":{},"ref_id":"4c9f9a87-4537-443c-a2bd-8f3c980701b4","editorial":{},"dissecado_em":null}};
+    window.__IMPERIO_SITE_META__ = {"slug":"black-vitalicia-combo-ultra-brandsdecode","title":"Black Vitalícia · Combo ULTRA · BrandsDecoded","originalUrl":"https://combo.brandsdecoded.com.br/combo-ultra-black","githubUrl":"https://github.com/vsugamele/imperio-swipefile/tree/main/sites/black-vitalicia-combo-ultra-brandsdecode","mode":"live-dom-clone","dissection":{"ref_id":"4c9f9a87-4537-443c-a2bd-8f3c980701b4","pagina":{"ctas":["QUERO MEU COMBO ULTRA","Quero meu Combo ULTRA"],"oferta":{"bonus":[],"preco":"R$ 297 à vista ou 12x de R$ 30,72, totalizando R$ 368,64 no parcelamento. O FAQ informa contratação separada do Claude Pro por US$ 20 mensais para usar o Reels com Claude.","produto":"Combo ULTRA da BrandsDecoded: Reels com Claude, Máquina de Carrosséis, Carrosséis com Claude, Claude Design, Diagnóstico de Marca, Páginas de Venda com Claude, Apresentações e Propostas, Lead-Copy, Headlines Virais, Clube do Prompt e mentoria mensal por 12 meses.","escassez":"Condição de Black Friday com contagem regressiva e encerramento informado em 30 de novembro de 2026.","garantia":"Garantia incondicional de 7 dias com possibilidade de solicitar reembolso.","ancoragem":"Soma declarada dos produtos vendidos separadamente: R$ 1.937; desconto anunciado de 85%."},"provas":["Número declarado de mais de 35 mil alunos.","Validação alegada em mais de 100 nichos.","Autoridade da própria marca com 300 mil seguidores atribuídos ao sistema de carrosséis.","Exemplos identificados de perfis com métricas de visualizações, curtidas e seguidores.","Comparação de seguidores antes e depois de um carrossel.","Demonstrações de vídeos e da plataforma.","Galeria de posts apresentados como produções de alunos.","Depoimentos atribuídos a alunos e coletados por formulário.","Alegação de mais de R$ 3 milhões em contratos com apresentações e propostas utilizadas pela marca."],"secoes":[{"tipo":"urgencia","ordem":1,"funcao":"Introduz um prazo percebido para reduzir o adiamento da decisão.","titulo":"Contagem regressiva de Black Friday","trecho":"Black Friday termina em"},{"tipo":"hero","ordem":2,"funcao":"Combina o resultado desejado, o mecanismo conhecido e uma indicação de adesão para conquistar atenção imediata.","titulo":"Promessa de produção automática","trecho":"Finalmente você vai poder criar conteúdo 100% automático"},{"tipo":"cta","ordem":3,"funcao":"Permite a conversão de visitantes já convencidos e reduz o risco percebido com a garantia.","titulo":"Primeira oportunidade de compra","trecho":"QUERO MEU COMBO ULTRA"},{"tipo":"lead","ordem":4,"funcao":"Conduz o visitante ao vídeo para aprofundar a compreensão do pacote.","titulo":"Convite à apresentação","trecho":"Assista à apresentação e conheça tudo o que você vai receber."},{"tipo":"prova","ordem":5,"funcao":"Materializa o potencial de alcance com exemplos individuais e métricas específicas.","titulo":"Resultados de perfis identificados","trecho":"313 mil curtidas em um único carrossel"},{"tipo":"prova","ordem":6,"funcao":"Combate a hipótese de que o método funciona apenas em categorias naturalmente populares.","titulo":"Diversidade de nichos","trecho":"Perfis de áreas completamente diferentes usando o mesmo método."},{"tipo":"cta","ordem":7,"funcao":"Aproveita o aumento de confiança provocado pelos resultados apresentados.","titulo":"Compra após as primeiras provas","trecho":"Quero meu Combo ULTRA"},{"tipo":"oferta","ordem":8,"funcao":"Organiza os produtos em criação, negócios, estratégia e acompanhamento para ampliar a percepção de abrangência.","titulo":"Mapa do pacote","trecho":"Todos os produtos com acesso vitalício dentro do Combo ULTRA."},{"tipo":"problema","ordem":9,"funcao":"Enquadra profissionais e ferramentas tradicionais como dependências que a solução pretende reduzir.","titulo":"Custo da produção tradicional","trecho":"Você não precisa mais pagar caro por designer e editor de vídeo."},{"tipo":"mecanismo","ordem":10,"funcao":"Transforma a promessa abstrata de automação em uma sequência operacional simples.","titulo":"Gravar, escolher e receber","trecho":"Você grava. O Claude edita."},{"tipo":"produto","ordem":11,"funcao":"Amplia o valor percebido ao listar formatos, atualizações e suporte de instalação.","titulo":"Recursos adicionais do editor","trecho":"Instalação guiada e atualizações do editor."},{"tipo":"produto","ordem":12,"funcao":"Reduz o receio de ficar sem orientação para aplicar as ferramentas.","titulo":"Acompanhamento mensal","trecho":"Mentorias ao vivo todos os meses."},{"tipo":"prova","ordem":13,"funcao":"Mostra aplicações concretas para tornar a capacidade do editor mais crível.","titulo":"Demonstrações de edição","trecho":"Vídeos que a gente editou aqui na BrandsDecoded com o Reels com Claude."},{"tipo":"produto","ordem":14,"funcao":"Aumenta a percepção de versatilidade ao apresentar diferentes linguagens e formatos de vídeo.","titulo":"Biblioteca de estilos","trecho":"Grave uma vez. Escolha a cara do seu vídeo."},{"tipo":"cta","ordem":15,"funcao":"Oferece uma ação imediata depois da exposição dos recursos visuais.","titulo":"Compra após a demonstração","trecho":"Quero meu Combo ULTRA"},{"tipo":"mecanismo","ordem":16,"funcao":"Explica como pesquisa, roteiro, template e exportação se conectam à promessa de velocidade.","titulo":"Sistema de carrosséis em quatro etapas","trecho":"Pesquisa, roteiro, design e exportação: tudo 100% automático."},{"tipo":"produto","ordem":17,"funcao":"Reduz a fricção de adoção ao permitir uso pelo Claude ou pela plataforma própria.","titulo":"Dois caminhos de utilização","trecho":"Dois jeitos de criar. Você escolhe."},{"tipo":"prova","ordem":18,"funcao":"Acumula exemplos de desempenho em nichos distintos para reforçar a aplicabilidade do método.","titulo":"Galeria de posts de alunos","trecho":"Posts reais, de nichos diferentes, criados com o nosso método."},{"tipo":"depoimentos","ordem":19,"funcao":"Acrescenta experiências pessoais de alcance, produtividade e aquisição de clientes às métricas dos posts.","titulo":"Relatos de aplicação","trecho":"Consegui fechar mais clientes, pois consegui aumentar minha produção de conteúdo."},{"tipo":"oferta","ordem":20,"funcao":"Reúne novamente os itens para consolidar a percepção de quantidade e acesso antes da discussão de preço.","titulo":"Recapitulação dos onze componentes","trecho":"Pela primeira vez na história, acesso vitalício a todas as plataformas e produtos da BrandsDecoded."},{"tipo":"cta","ordem":21,"funcao":"Converte o interesse gerado pela soma dos produtos em uma decisão de aquisição.","titulo":"Compra após a recapitulação","trecho":"Quero meu Combo ULTRA"},{"tipo":"objecoes","ordem":22,"funcao":"Responde a dúvidas sobre tamanho do perfil, tentativas anteriores, nicho, exposição e criatividade com argumentos e casos.","titulo":"Crenças que impedem a adesão","trecho":"Meu perfil é pequeno, não vou alcançar ninguém."},{"tipo":"oferta","ordem":23,"funcao":"Compara o valor separado dos componentes com o preço do combo para tornar a compra percebida como vantajosa.","titulo":"Ancoragem e preço promocional","trecho":"Valor total R$ 1.937"},{"tipo":"cta","ordem":24,"funcao":"Apresenta a ação de compra após revelar parcelamento e valor à vista.","titulo":"Compra com preço definido","trecho":"12x de R$ 30,72"},{"tipo":"garantia","ordem":25,"funcao":"Reduz o medo de inadequação ao permitir experimentar e solicitar reembolso no prazo informado.","titulo":"Reversão de risco","trecho":"Garantia incondicional de 7 dias"},{"tipo":"depoimentos","ordem":26,"funcao":"Retoma a confiança nos resultados depois da apresentação do investimento.","titulo":"Reforço social após o preço","trecho":"Veja mais relatos de quem aplicou o nosso método."},{"tipo":"produto","ordem":27,"funcao":"Ajuda criadores, prestadores e empresários a reconhecer seu uso possível e explicita a necessidade de aplicação.","titulo":"Qualificação do comprador","trecho":"Está disposto a aplicar o método."},{"tipo":"cta","ordem":28,"funcao":"Oferece o próximo passo ao visitante que se reconheceu no público descrito.","titulo":"Compra após identificação","trecho":"Quero meu Combo ULTRA"},{"tipo":"faq","ordem":29,"funcao":"Resolve dúvidas sobre assinatura adicional, equipamento, experiência, acesso, pagamento e prazo da oferta.","titulo":"Condições práticas e comerciais","trecho":"Você precisa do Claude Pro, que custa US$ 20 por mês, contratado separadamente."},{"tipo":"cta","ordem":30,"funcao":"Captura a decisão após a resolução das dúvidas finais.","titulo":"Compra após esclarecimentos","trecho":"Quero meu Combo ULTRA"}],"headline":"Finalmente você vai poder criar conteúdo 100% automático, em vídeo e carrossel, que traz seguidores e compradores, com o Claude.","mecanismo":"A página apresenta um sistema da BrandsDecoded que combina Claude, comandos prontos, modelos de conteúdo validados e plataforma própria para executar pesquisa, roteiro, design, exportação e edição. O diferencial alegado é incorporar padrões aprendidos com mais de 1.700 posts e aplicações em mais de 100 nichos, tornando a produção repetível com menos trabalho manual.","tipo_pagina":"pagina_vendas","por_que_converte":"A estrutura combina um desejo imediato de produtividade com um mecanismo familiar, demonstrações concretas e provas sociais distribuídas antes e depois da oferta. A apresentação do processo em etapas reduz a dificuldade percebida, enquanto ancoragem, parcelamento, garantia e prazo sustentam a decisão de compra. A força persuasiva perde consistência quando a automação absoluta, a promessa financeira e a duração do acesso ultrapassam ou contradizem os detalhes e as evidências apresentados.","objecoes_tratadas":["Meu perfil tem poucos seguidores.","Meu nicho não tem potencial de alcance.","Já tentei cursos e estratégias sem resultado.","Tenho vergonha de aparecer.","Não sei escrever ou não tenho criatividade.","Não domino design nem edição de vídeo.","Não sei usar inteligência artificial.","Não tenho computador potente.","Preciso produzir conteúdo para vários clientes.","Não sei se preciso pagar uma assinatura adicional.","Tenho dúvidas sobre o conteúdo e a duração do acesso.","Tenho dúvidas sobre pagamento e parcelamento."]},"copy":{"cta":"Quero meu Combo ULTRA","prova":"A página afirma “+35 mil alunos”, validação em “mais de 100 nichos” e um sistema que levou a marca a “300 mil seguidores”. Sustenta essas alegações com exemplos identificados de perfis, métricas de posts, demonstrações e relatos de alunos; esses resultados são apresentados pela página e não foram verificados independentemente.","vilao":"A dependência de designers, editores, agências e ferramentas de edição que exigem dinheiro, tempo e habilidade técnica: “Você não precisa mais pagar caro por designer e editor de vídeo.”","gancho":"Finalmente você vai poder criar conteúdo 100% automático, em vídeo e carrossel, que traz seguidores e compradores, com o Claude.","promessa":"Na imagem: “criar conteúdo 100% automático, em vídeo e carrossel, que traz seguidores e compradores, com o Claude.” No texto fornecido, a promessa alternativa acrescenta: “atrair seguidores e faturar R$ 10 mil por mês com a ajuda do Claude.”","mecanismo":"Um sistema de criação com Claude e plataforma própria que combina pesquisa de temas, roteiros no tom de voz do usuário, templates validados, design, exportação e edição automática. A formulação “Você grava. O Claude edita.” torna o funcionamento concreto e fácil de visualizar."},"editorial":{"topic":"Oferta de Black Friday de ferramentas de IA para criar conteúdo, atrair seguidores e vender pelo Instagram.","format":"Página de vendas longa com apresentação em vídeo, demonstrações, provas sociais, detalhamento dos produtos, ancoragem de preço e perguntas frequentes.","payoff":"Produzir vídeos e carrosséis com menos esforço e dependência de terceiros, buscando crescimento de audiência e oportunidades comerciais.","critique":"A headline da imagem promete criação “100% automático”, mas o processo exige gravação em alguns formatos, escolha de estilos, aprovação e publicação. O texto fornecido apresenta outra headline, com promessa de faturar R$ 10 mil por mês, sem demonstrar resultados financeiros equivalentes nas provas exibidas. Curtidas e visualizações sustentam alcance, mas não comprovam receita nem resultados típicos. Há uma inconsistência entre o acesso vitalício anunciado e a nota de acesso de 12 meses à plataforma Máquina de Carrosséis. O Claude Pro pago separadamente aparece apenas no FAQ. A abundância de produtos, estilos e repetições pode dificultar a compreensão do caminho inicial de uso.","transfer":"Reutilizar a sequência promessa de resultado, validação social, demonstração simples do processo, apresentação do pacote, provas específicas, objeções, comparação de valor e fechamento com garantia. Para outro produto, substituir o desejo, a tarefa trabalhosa e o mecanismo, mantendo claras as condições de uso e usando provas compatíveis com o resultado prometido.","ctaObserved":"O botão principal diz “QUERO MEU COMBO ULTRA” na imagem e aparece repetidamente como “Quero meu Combo ULTRA” no texto, acompanhado de garantia de sete dias.","primaryNiche":"Marketing de conteúdo e produção criativa com inteligência artificial.","copyOperation":"Desloca a explicação da dificuldade de produzir conteúdo da falta de talento para a ausência de um sistema pronto. Apresenta o Claude, combinado com métodos e ferramentas da BrandsDecoded, como uma infraestrutura capaz de executar tarefas antes distribuídas entre vários profissionais.","audienceHypothesis":"Criadores, profissionais autônomos, pequenos empresários e prestadores de serviços de conteúdo que conhecem o potencial da IA, mas encontram dificuldades para produzir com frequência, editar vídeos e transformar atenção em clientes."},"aliases":["https://ops.brandsdecoded.com.br/r/blackultra","https://combo.brandsdecoded.com.br/combo-ultra-black","https://combo.brandsdecoded.com.br/combo-claude-ads"],"branding":{"paleta":{"cream":"#FFF8EF","cream_2":"#FFFDF9","ink":"#0F0D0C","coral":"#E8421A","coral_2":"#FF6A3D","peach":"#FFE6DA"},"fontes":["Inter Tight","Inter"]},"engenharia":{"stack":"Vanilla HTML + Inline CSS + Vanilla JS (zero framework, WOFF2 self-hosted)","destaques":["Filtro anti-prerender / aba oculta (document.prerendering + visibilityState) contra visitas fantasmas de IG/Chrome","Separação xcod (visitante 400d) vs sck (ID único 25 chars [a-z0-9] por tentativa Hotmart) + sendBeacon no clique","GTM diferido para primeira interação real (pointerdown/keydown/scroll) ou requestIdleCallback","Vídeos preview com preload=none controlados por IntersectionObserver (play >= 35%, pause offscreen)","Trilho horizontal com física de arraste por inércia (rAF glide + snap) e barra de progresso sincronizada"]},"dissecado_em":"2026-11-27T16:07:56.888Z"}};
   </script>
   <script src="/assets/imperio-animation-engine.js" defer></script>
 </body></html>
