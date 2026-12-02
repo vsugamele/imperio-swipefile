@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="pt-PT" data-theme="dark" class="js"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0B0C">
+<meta name="description" content="Rafael Calderaro, estrategista digital para PME. Raio-X Digital, Presença Local, Método Loop, sites, anúncios e mentoria para trabalhar online.">
+<meta property="og:title" content="Rafael Calderaro · Estrategista digital para PME">
+<meta property="og:description" content="Estratégias para a sua empresa conquistar clientes pela internet, vender mais e fazer cada cliente voltar.">
+<meta property="og:locale" content="pt_PT">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAADOUlEQVRYhe2VPYhdRRTH//9zZl6yfoBGNkRQFAJBUhixs9wuBIIEo2IhiBAVQaOoC2lisFi2SEQlkiIGgmVIGQgpgiksIgRSCInVVrpKRGM+3u69b9/MSXG/5r4P3ya+zh24b+bNzJ3f75wZ5gIb5f9euJ5J2TfP7xXyGIQqIoCweFXLdtnHakwIVv1MxyRZ1a5y74X9bhL89sJzT2A1P2XkLEQQE2AbKjAhWAJNpJRIxpK5JBUAJgr4bOWYicxW0GZhAcihhdO6nsvhsSju4MQtWJ3fNmfgxTJaVtEhlRiRCQ4A00yU7511b//06r9mwD5+amal2z0JIZuIGlAT3XDKbUDQainCRG55h48qzliB7s2/Dpty+2C0xhESQ/8J4+gxKuf5wS+/TRSI/fAC+lZkYwg0IMExEkPy+sPmz5dO4tOGM1Yg7/Re85nfUdjEsjcUlS9+fN0G4H39rrXa5SQPPJTrNRKWcsYeQjNw7cSL79Pp0xACCkAEIgI4V0YlgAqkirIpAU5OcM/5X8etPzEDa0d3vgXNj5sWEJawKAJqKE60FhJRmza1lImxC2DhgQTuHNm+NWS9o1TWC1siUWREij0uBat2se9yi5v96UnwsQKa5V9BscVSSA1vy7Ta1VzKvLx+afmBBO5+uGW3ZdkbaXQYBFQSSTYSwct64+p364EDxdGqyx9v4mEHd54hPoYYYTECIcJiAEIEYoSVNcqxuq94cjPb4w7d+HO9Aq0MzMTOPqxmz6SHalTaMSb94riw6bOl6+uFDwlE3zsnofMFg22yEACEamGABQQCmHMQV4pV3wcnNzt/P/nl/cAx6h6wMy/NrK3End775nLxvrlwAMBxmbsv/H6/sIkCZuDat7su0ukcVEFXPBisgX/wSD7LuUv9/yrQ2oJ8cccBut4cShicwhI4nAKqgNOfZQrwlsDdI89uQ54vWj+B6rCIOe2p6HvTgLcEeHvleHT6OEdE38qC1wUeuHJtqgLddx992bLeK1CF+Qoqo7JwvdPvLU4LXguE1fxrOoWpgv1kv9vRR1O+w0+W8qkLIMYr1rMAhgLqFegX0YuvDp98P7O4/OM04RtlowDAPeyWGo0r1hR6AAAAAElFTkSuQmCC">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<title>Rafael Calderaro · Links</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+
+<style>
+/* Linguagem visual: fundo escuro com brilho laranja e grelha, foto recortada sobre faixas inclinadas,
+   anel de texto a girar, selos flutuantes, faixas de serviços a correr e cartões em degradê laranja. */
+:root{
+  --bg:#0B0B0C; --bg-2:#131315; --surface:#161618; --surface-2:#1E1E21; --ink:#F3F3F1; --muted:#A9A9AE; --line:rgba(255,255,255,.09);
+  --l1:#FF8A00; --l2:#FF6A00; --l3:#FF9A2E; --l4:#E25400;
+  --grad:linear-gradient(125deg,#FF9A1F 0%,#FF7A00 48%,#F25C05 100%);
+  --grad-txt:linear-gradient(110deg,#FFB347 0%,#FF7A00 55%,#FF5A0A 100%);
+  --chip:rgba(20,20,22,.78); --chip-line:rgba(255,255,255,.12);
+  --card-dark:#151517;
+  --ft:"Outfit",system-ui,sans-serif; --f:"Inter",system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.75,.2,1); --mola:cubic-bezier(.34,1.56,.64,1);
+  --r:26px;
+}
+:root[data-theme="light"]{
+  --bg:#F3F2EF; --bg-2:#EAE8E4; --surface:#FFFFFF; --surface-2:#F1EFEB; --ink:#0F0F10; --muted:#5C5C62; --line:rgba(0,0,0,.08);
+  --chip:rgba(255,255,255,.86); --chip-line:rgba(0,0,0,.08);
+  --card-dark:#FFFFFF;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;touch-action:manipulation;background:var(--bg)}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;transition:background .4s,color .4s}
+button{font:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--l1);outline-offset:3px;border-radius:14px}
+h1,h2,h3{font-family:var(--ft);margin:0;letter-spacing:-.03em}
+.nw{white-space:nowrap}
+.app{position:relative;max-width:460px;margin:0 auto;overflow-x:clip;padding:0 18px calc(28px + env(safe-area-inset-bottom,0px))}
+
+/* fundo: brilho e grelha */
+.bg-fx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.bg-fx .glow{position:absolute;width:120vmax;height:120vmax;right:-55vmax;top:-60vmax;border-radius:50%;background:radial-gradient(closest-side,rgba(255,106,0,.30),rgba(255,106,0,.08) 55%,transparent);filter:blur(10px);animation:deriva 16s ease-in-out infinite alternate}
+.bg-fx .grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse at 70% 10%,#000 0,transparent 60%);mask-image:radial-gradient(ellipse at 70% 10%,#000 0,transparent 60%);opacity:.6}
+:root[data-theme="light"] .bg-fx .glow{background:radial-gradient(closest-side,rgba(255,122,0,.22),rgba(255,122,0,.06) 55%,transparent)}
+@keyframes deriva{to{transform:translate(-8vmax,10vmax) scale(1.08)}}
+
+/* barra do topo (pílula de vidro) */
+.bar{position:sticky;top:calc(10px + env(safe-area-inset-top,0px));z-index:40;margin:10px 0 0;display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:color-mix(in srgb,var(--surface) 72%,transparent);border:1px solid var(--chip-line);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 18px 40px -22px rgba(0,0,0,.7)}
+.bar .sp{flex:1}
+.bar .ttl{flex:1;min-width:0;font-family:var(--ft);font-weight:700;font-size:16.5px;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:4px}
+.ib{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--surface-2);border:1px solid var(--chip-line);cursor:pointer;color:var(--ink);transition:transform .25s var(--mola),background .2s}
+.ib svg{width:19px;height:19px}
+.ib:active{transform:scale(.9)}
+@media (max-width:375px){.bar{gap:4px;padding:5px}.ib{width:36px;height:36px}.wa{height:36px;font-size:14px;padding:0 12px 0 10px}.ib svg{width:17px;height:17px}}
+.wa{flex:none;display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 15px 0 12px;border-radius:999px;background:var(--grad);color:#1A0A00;font-family:var(--ft);font-weight:700;font-size:15px;box-shadow:0 10px 24px -10px rgba(255,106,0,.85);transition:transform .25s var(--mola)}
+.wa svg{width:20px;height:20px}
+.wa.only{width:42px;padding:0;justify-content:center}
+.wa:active{transform:scale(.94)}
+.theme .i-sun{display:none}
+:root[data-theme="light"] .theme .i-sun{display:block}
+:root[data-theme="light"] .theme .i-moon{display:none}
+
+/* ===== hero ===== */
+.hero-frame{position:relative;margin-top:12px;border-radius:28px;overflow:hidden;isolation:isolate;transform:translateZ(0)}
+.stage{position:relative;height:430px;margin:0;overflow:hidden;isolation:isolate}
+.logo-fundo{position:absolute;z-index:0;left:50%;top:70px;width:min(118%,560px);height:auto;translate:-50% 0;overflow:visible;filter:drop-shadow(0 22px 40px rgba(255,106,0,.45))}
+.js .stage .lb{opacity:0;transform:translateX(12px);transition:opacity .8s ease,transform 1.2s var(--ease)}
+.js .stage .lb1{transition-delay:.15s}.js .stage .lb2{transition-delay:.35s}.js .stage .lb3{transition-delay:.55s}
+.js .stage.go .lb{opacity:1;transform:none}
+.band{position:absolute;height:92px;border-radius:30px;background:var(--grad);transform:skewX(-42deg);box-shadow:0 20px 50px -24px rgba(255,106,0,.9)}
+.band-a{right:-80px;top:132px;width:300px;height:78px}
+.band-b{left:-100px;top:236px;width:300px;height:70px;background:linear-gradient(125deg,#E25400,#FF8A00 75%);opacity:.95}
+.ring{position:absolute;left:50%;top:44%;width:330px;height:330px;translate:-50% -50%;z-index:1;pointer-events:none}
+.ring svg{width:100%;height:100%;overflow:visible;animation:gira 26s linear infinite}
+.ring text{font-family:var(--ft);font-weight:600;font-size:12.5px;letter-spacing:.24em;fill:var(--ink);fill-opacity:.9;text-transform:uppercase}
+@keyframes gira{to{transform:rotate(360deg)}}
+.photo{position:absolute;left:50%;bottom:-6px;height:410px;width:auto;translate:-50% 0;z-index:2;-webkit-mask-image:linear-gradient(to bottom,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 78%,transparent 100%)}
+.chip{position:absolute;z-index:3;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:var(--chip);border:1px solid var(--chip-line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-family:var(--ft);font-weight:600;font-size:14px;white-space:nowrap;box-shadow:0 14px 30px -14px rgba(0,0,0,.7);animation:boia 7s ease-in-out infinite}
+.chip svg.ok{width:16px;height:16px;color:var(--l1)}
+.chip .flag{width:18px;height:18px;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.chip-a{left:10px;top:236px}
+.chip-b{right:10px;top:168px;animation-duration:8s;animation-delay:-1.6s}
+.chip-c{right:10px;bottom:104px;animation-duration:7.5s;animation-delay:-3s}
+@keyframes boia{50%{transform:translateY(-5px)}}
+
+/* faixas de serviços */
+.ribbons{position:relative;z-index:4;margin:-74px 0 0;height:118px;pointer-events:none}
+.rb{position:absolute;left:-10%;right:-10%;display:flex;overflow:hidden;white-space:nowrap}
+.rb-a{top:18px;transform:rotate(-4deg);background:var(--grad);color:#1A0A00;box-shadow:0 14px 30px -14px rgba(255,106,0,.8)}
+.rb-b{top:62px;transform:rotate(2.5deg);background:#111113;color:#F3F3F1;border-top:1px solid rgba(255,255,255,.08)}
+.rb .track{display:flex;flex:none;gap:22px;padding:11px 11px;animation:corre 70s linear infinite;font-family:var(--ft);font-weight:800;font-size:15px;letter-spacing:.02em;text-transform:uppercase}
+.rb-b .track{animation-direction:reverse;font-weight:600;font-size:13.5px;padding:9px 11px}
+.rb .track i{font-style:normal;color:inherit;opacity:.75}
+.rb-b .track i{color:var(--l1);opacity:1}
+@keyframes corre{to{transform:translateX(-100%)}}
+
+.hero-txt{position:relative;z-index:5;margin-top:14px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-family:var(--ft);font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--l1)}
+.eyebrow::before{content:"";width:26px;height:2px;border-radius:2px;background:var(--l1)}
+.hero-txt h1{margin-top:12px;font-size:46px;line-height:1;font-weight:800}
+.hero-txt h1 span{font-weight:400}
+.hero-txt h1.logo-nome{display:flex;align-items:center;gap:12px;font-size:clamp(30px,9.4vw,44px);letter-spacing:-.035em}
+.hero-txt h1.logo-nome span{font-weight:800}
+.hero-txt h1.logo-nome svg{flex:none;width:1.25em;height:1em}
+.lead{margin:14px 0 0;font-size:17px;line-height:1.55;color:var(--muted);text-wrap:balance}
+.lead em,.h2 em{font-style:normal;font-weight:700;background:var(--grad-txt);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ctas{display:grid;grid-template-columns:1.25fr 1fr;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:54px;padding:0 18px;border-radius:999px;font-family:var(--ft);font-weight:700;font-size:16px;white-space:nowrap;transition:transform .25s var(--mola),background .2s,border-color .2s}
+.btn svg{width:20px;height:20px}
+.btn-p{background:var(--grad);color:#1A0A00;box-shadow:0 16px 34px -14px rgba(255,106,0,.9)}
+.btn-g{border:1.5px solid var(--chip-line);background:color-mix(in srgb,var(--surface) 40%,transparent)}
+.btn:active{transform:scale(.96)}
+
+/* ===== secções ===== */
+.sec{margin-top:42px}
+.h2{margin-top:10px;font-size:30px;line-height:1.08;font-weight:800;text-wrap:balance}
+.sub{margin:10px 0 0;color:var(--muted);font-size:16px;text-wrap:pretty}
+
+/* mosaicos de perfil */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:250px;padding:14px;border-radius:var(--r);overflow:hidden;cursor:pointer;isolation:isolate;transition:transform .35s var(--mola)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(255,255,255,.18),transparent 40%);opacity:.5;pointer-events:none}
+.tile.biz{background:var(--grad);color:#1A0A00}
+.tile.dig{background:var(--card-dark);color:var(--ink);border:1px solid var(--line)}
+.tile.dig::before{content:"";position:absolute;z-index:-1;width:220px;height:220px;right:-90px;top:-90px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,106,0,.45),transparent)}
+.tile .art{position:absolute;top:56px;left:50%;translate:-50% 0;width:124px;height:86px}
+.tile .art svg{width:100%;height:100%;display:block}
+.tile .t{font-family:var(--ft);font-size:17px;font-weight:800;line-height:1.12;letter-spacing:-.02em}
+.tile .s{font-size:13px;line-height:1.4;font-weight:600}
+.tile .ln1{display:block;white-space:nowrap}
+.tile.biz .s{color:rgba(26,10,0,.78)}
+.tile.dig .s{color:var(--muted)}
+.tile .go{display:inline-grid;vertical-align:-4px;margin-left:4px;width:22px;height:22px;border-radius:50%;place-items:center}
+.tile.biz .go{background:#1A0A00;color:#FF9A1F}
+.tile.dig .go{background:var(--grad);color:#1A0A00}
+.tile .go svg{width:13px;height:13px}
+.tile .tag{position:absolute;top:12px;left:12px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;font-family:var(--ft);font-size:12px;font-weight:700;background:#fff;color:#1A0A00;box-shadow:0 6px 14px -8px rgba(0,0,0,.5)}
+.tile .tag i{width:7px;height:7px;border-radius:50%;background:#16A34A;position:relative}
+.tile .tag i::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #16A34A;opacity:0;animation:ping 2.2s ease-out infinite}
+@keyframes ping{0%{transform:scale(.5);opacity:.7}100%{transform:scale(1.7);opacity:0}}
+.tile .t,.tile .s{padding-right:0}
+.tile:active{transform:scale(.97)}
+@media (hover:hover){.tile:hover{transform:translateY(-4px)}}
+
+/* ilustrações animadas */
+.ln{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.bar-g{transform-box:fill-box;transform-origin:50% 100%;animation:grow 3.6s var(--ease) infinite}
+.bar-g.b2{animation-delay:.25s}.bar-g.b3{animation-delay:.5s}
+@keyframes grow{0%{transform:scaleY(.15)}35%,80%{transform:scaleY(1)}100%{transform:scaleY(.15)}}
+.trend{stroke-dasharray:120;stroke-dashoffset:120;animation:draw 3.6s var(--ease) infinite}
+@keyframes draw{0%,10%{stroke-dashoffset:120}45%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:120}}
+.flow{stroke-dasharray:4 7;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-22}}
+.node{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
+.node.n2{animation-delay:.8s}.node.n3{animation-delay:1.6s}
+@keyframes pulse{50%{transform:scale(1.25)}}
+.type{transform-box:fill-box;transform-origin:0 50%;animation:type 4s steps(12) infinite}
+.type.t2{animation-delay:.6s}.type.t3{animation-delay:1.2s}
+@keyframes type{0%{transform:scaleX(0)}40%,85%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+
+/* quem sou */
+.about{display:grid;gap:18px;margin-top:46px}
+.about .pic{position:relative;border-radius:22px 22px 22px 22px;overflow:hidden;aspect-ratio:5/4;clip-path:polygon(0 0,100% 0,100% 72%,80% 100%,0 100%);background:#111}
+.about .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform:scale(1.04);transition:transform 1.2s var(--ease)}
+.about .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.55))}
+.about .pic .cap{position:absolute;left:14px;bottom:14px;z-index:1;padding:7px 12px;border-radius:999px;background:var(--chip);border:1px solid var(--chip-line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:var(--ft);font-weight:600;font-size:13px;color:var(--ink)}
+.about .pic .cap .flag{width:16px;height:16px;vertical-align:-3px;margin-right:4px;border-radius:50%}
+.about p{margin:12px 0 0;color:var(--muted);font-size:16px;text-wrap:balance}
+@media (max-width:375px){.about p{font-size:15px}}
+.about p b{color:var(--ink);font-weight:700}
+
+/* ===== ecrãs de setor ===== */
+.screen.enter-r{animation:inR .45s var(--ease)}
+.screen.enter-l{animation:inL .45s var(--ease)}
+@keyframes inR{from{transform:translateX(30px);opacity:.3}}
+@keyframes inL{from{transform:translateX(-30px);opacity:.3}}
+.intro{margin-top:26px}
+.cards{display:grid;gap:14px;margin-top:20px}
+.card{position:relative;display:block;width:100%;text-align:left;border:0;padding:20px 20px 18px;border-radius:var(--r);overflow:hidden;cursor:pointer;isolation:isolate;min-height:196px;transition:transform .35s var(--mola),box-shadow .3s}
+.card.or{background:var(--grad);color:#1A0A00;box-shadow:0 20px 40px -26px rgba(255,106,0,.9)}
+.card.dk{background:var(--card-dark);color:var(--ink);border:1px solid var(--line)}
+.card.dk::before{content:"";position:absolute;z-index:-1;width:260px;height:260px;right:-110px;bottom:-120px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,106,0,.42),transparent)}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(255,255,255,.16),transparent 35%);pointer-events:none}
+.card .obj{position:absolute;right:10px;top:50px;width:112px;height:112px;pointer-events:none;animation:boia 5s ease-in-out infinite}
+.card .obj svg{width:100%;height:100%;display:block;overflow:visible}
+.card .lbl{display:inline-block;margin-bottom:10px;padding:4px 10px;border-radius:999px;font-family:var(--ft);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.card.or .lbl{background:#1A0A00;color:#FFB347}
+.card.dk .lbl{background:var(--grad);color:#1A0A00}
+.card h3{font-size:25px;font-weight:800;line-height:1.08;padding-right:110px}
+.card p{margin:8px 0 0;font-size:15px;line-height:1.45;padding-right:112px;text-wrap:pretty}
+.card.or p{color:rgba(26,10,0,.82)}
+.card.dk p{color:var(--muted)}
+.card .foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px}
+.pill{display:inline-flex;align-items:center;padding:7px 14px;border-radius:999px;font-family:var(--ft);font-weight:700;font-size:15px}
+.card.or .pill{background:rgba(255,255,255,.92);color:#1A0A00}
+.card.dk .pill{background:var(--surface-2);color:var(--ink);border:1px solid var(--line)}
+.arrow{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;transition:transform .3s var(--mola)}
+.card.or .arrow{background:rgba(255,255,255,.92);color:#1A0A00}
+.card.dk .arrow{background:var(--grad);color:#1A0A00}
+.arrow svg{width:18px;height:18px}
+.card:active{transform:scale(.98)}
+@media (hover:hover){.card:hover{transform:translateY(-4px)}.card:hover .arrow{transform:translateX(3px) rotate(-45deg)}}
+.card.hl{box-shadow:0 0 0 3px var(--ink),0 20px 40px -26px rgba(255,106,0,.9)}
+
+/* folha (mais serviços) */
+.scrim{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:88vh;overflow:auto;background:var(--bg-2);border-top:1px solid var(--line);border-radius:30px 30px 0 0;padding:10px max(20px,env(safe-area-inset-right,0px)) calc(20px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px));transform:translateY(105%);visibility:hidden;transition:transform .45s var(--ease),visibility 0s .45s}
+.sheet.on{transform:none;visibility:visible;transition:transform .45s var(--ease)}
+.sheet .wrap{max-width:460px;margin:0 auto}
+.grab{width:46px;height:5px;border-radius:5px;background:var(--line);margin:0 auto 16px}
+.sheet h3{font-size:26px;font-weight:800}
+.sheet .sub{margin-bottom:8px}
+.svc{display:flex;align-items:flex-start;gap:14px;padding:16px 2px;border-top:1px solid var(--line)}
+.svc:first-of-type{border-top:0}
+.svc .ck{flex:none;width:30px;height:30px;margin-top:2px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#1A0A00}
+.svc .ck svg{width:15px;height:15px}
+.svc span{flex:1;min-width:0}
+.svc b{display:block;font-family:var(--ft);font-size:17px;font-weight:700;line-height:1.25}
+.svc em{display:block;margin-top:3px;font-style:normal;font-size:14px;line-height:1.45;color:var(--muted);text-wrap:pretty}
+.svc .wa-i{flex:none;width:20px;height:20px;margin-top:5px;color:var(--l1,#FF8A00)}
+.close{margin-top:12px;width:100%;height:52px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-family:var(--ft);font-weight:700;font-size:16px;cursor:pointer}
+
+/* rodapé */
+.ft{margin:34px 0 4px;text-align:center}
+.ft a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;color:var(--muted);font-size:13px;font-weight:500}
+.ft b{color:var(--ink);font-weight:700}
+
+/* entradas */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .9s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .stage .band-a{transform:skewX(-42deg) translateX(120%);transition:transform 1.4s var(--ease) .1s}
+.js .stage .band-b{transform:skewX(-42deg) translateX(-120%);transition:transform 1.4s var(--ease) .3s}
+.js .stage .photo{opacity:0;translate:-50% 40px;transition:opacity .8s ease .2s,translate 1.1s var(--ease) .2s}
+.js .stage .ring{opacity:0;scale:.5;transition:opacity .8s ease .9s,scale 1.2s var(--mola) .9s}
+.js .stage .chip{opacity:0;scale:.4;transition:opacity .4s,scale .8s var(--mola)}
+.js .stage .chip-a{transition-delay:1.2s}.js .stage .chip-b{transition-delay:1.4s}.js .stage .chip-c{transition-delay:1.6s}
+.js .stage.go .band-a,.js .stage.go .band-b{transform:skewX(-42deg)}
+.js .stage.go .photo{opacity:1;translate:-50% 0}
+.js .stage.go .ring{opacity:1;scale:1}
+.js .stage.go .chip{opacity:1;scale:1}
+
+@media (max-width:370px){
+  .hero-txt h1{font-size:40px}
+  .hero-txt h1.logo-nome{font-size:clamp(28px,9vw,40px)}
+  .card h3{font-size:22px}
+  .ctas{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv,.js .stage *{opacity:1!important;transform:none!important;scale:1!important;translate:none!important}.js .stage .lb{transform:none!important}.js .stage .band{transform:skewX(-42deg)!important}.js .stage .photo,.js .stage .ring{translate:-50% 0!important}.js .stage .ring{translate:-50% -50%!important}}
+@media (max-width:429px){.bar.sub .wa{width:40px;padding:0;justify-content:center}.bar.sub .wa .wl{display:none}}
+@media (max-width:375px){.bar.sub .wa{width:36px}}
+</style>
+
+  <link rel="stylesheet" href="/assets/imperio-animation-engine.css" />
+</head>
+<body>
+<div class="bg-fx" aria-hidden="true"><div class="glow"></div><div class="grid"></div></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+  <symbol id="f-pt" viewBox="0 0 20 20"><defs><clipPath id="cpt"><circle cx="10" cy="10" r="10"></circle></clipPath></defs><g clip-path="url(#cpt)"><rect width="8" height="20" fill="#046A38"></rect><rect x="8" width="12" height="20" fill="#DA291C"></rect><circle cx="8" cy="10" r="3.7" fill="#FFE900"></circle><circle cx="8" cy="10" r="2.1" fill="#DA291C" stroke="#fff" stroke-width=".9"></circle></g></symbol>
+  <symbol id="f-br" viewBox="0 0 20 20"><defs><clipPath id="cbr"><circle cx="10" cy="10" r="10"></circle></clipPath></defs><g clip-path="url(#cbr)"><rect width="20" height="20" fill="#009C3B"></rect><path d="M10 3.4 18.2 10 10 16.6 1.8 10Z" fill="#FFDF00"></path><circle cx="10" cy="10" r="3.7" fill="#002776"></circle></g></symbol>
+  <linearGradient id="g-cream" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF7EC"></stop><stop offset="1" stop-color="#FFD9B0"></stop></linearGradient>
+  <linearGradient id="g-logo" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#F25C05"></stop><stop offset="1" stop-color="#FFB347"></stop></linearGradient>
+  <symbol id="logo" viewBox="1 9 63 51"><g fill="url(#g-logo)" stroke="url(#g-logo)" stroke-width="4" stroke-linejoin="round"><path d="M4.5 56 H20.5 L27.18 45.5 H11.18 Z"></path><path d="M9.8 39 H37.8 L44.48 28.5 H16.48 Z"></path><path d="M15.1 22 H55.1 L61.78 11.5 H21.78 Z"></path></g></symbol>
+  <linearGradient id="g-or" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB347"></stop><stop offset="1" stop-color="#F25C05"></stop></linearGradient>
+</svg>
+
+<div class="app">
+
+  <!-- ===================== INÍCIO ===================== -->
+  <section class="screen" id="s-home" aria-label="Início">
+    <header class="bar">
+      <a class="wa" data-wa="hello" href="https://wa.me/351920145060?text=Ol%C3%A1%20Rafael!%20Vim%20do%20Instagram." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"></use></svg><span class="wl">Falar comigo</span></a>
+      <a class="ib site" href="https://rafaelcalderaro.com/" target="_blank" rel="noopener" aria-label="Site rafaelcalderaro.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg></a>
+      <a class="ib" href="https://www.instagram.com/orafacalderaro/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"></circle></svg></a>
+      <a class="ib" href="https://www.linkedin.com/in/orafacalderaro/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21H9.5V9.75Z"></path></svg></a>
+      <span class="sp"></span>
+      <button class="ib theme" type="button" aria-label="Mudar para modo claro" aria-pressed="true">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"></path></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+      </button>
+    </header>
+
+    <div class="hero-frame">
+    <div class="stage go" id="stage">
+      <svg class="logo-fundo" viewBox="1 9 63 51" aria-hidden="true"><g fill="url(#g-logo)" stroke="url(#g-logo)" stroke-width="4" stroke-linejoin="round"><path class="lb lb1" d="M4.5 56 H20.5 L27.18 45.5 H11.18 Z"></path><path class="lb lb2" d="M9.8 39 H37.8 L44.48 28.5 H16.48 Z"></path><path class="lb lb3" d="M15.1 22 H55.1 L61.78 11.5 H21.78 Z"></path></g></svg>
+      <img class="photo" src="https://calderaro.appbio.pro/rafa-v5.webp" alt="Rafael Calderaro" width="615" height="814" fetchpriority="high">
+      <span class="chip chip-a"><svg class="ok" aria-hidden="true"><use href="#i-check"></use></svg>+500 empresas atendidas</span>
+      <span class="chip chip-b"><svg class="flag" aria-hidden="true"><use href="#f-pt"></use></svg><svg class="flag" aria-hidden="true"><use href="#f-br"></use></svg>Portugal e Brasil</span>
+      <span class="chip chip-c"><svg class="ok" aria-hidden="true"><use href="#i-check"></use></svg>+10 anos no digital</span>
+    </div>
+
+    <div class="ribbons" aria-hidden="true">
+      <div class="rb rb-a"><div class="track"><span>Raio-X Digital</span><i>✦</i><span>Presença Local</span><i>✦</i><span>Método Loop</span><i>✦</i><span>Sites</span><i>✦</i><span>Anúncios</span><i>✦</i><span>Mentoria</span><i>✦</i><span>Raio-X Digital</span><i>✦</i><span>Presença Local</span><i>✦</i><span>Método Loop</span><i>✦</i><span>Sites</span><i>✦</i><span>Anúncios</span><i>✦</i><span>Mentoria</span><i>✦</i></div><div class="track"><span>Raio-X Digital</span><i>✦</i><span>Presença Local</span><i>✦</i><span>Método Loop</span><i>✦</i><span>Sites</span><i>✦</i><span>Anúncios</span><i>✦</i><span>Mentoria</span><i>✦</i><span>Raio-X Digital</span><i>✦</i><span>Presença Local</span><i>✦</i><span>Método Loop</span><i>✦</i><span>Sites</span><i>✦</i><span>Anúncios</span><i>✦</i><span>Mentoria</span><i>✦</i></div></div>
+      <div class="rb rb-b"><div class="track"><span>Mais clientes</span><i>✦</i><span>Clientes que voltam</span><i>✦</i><span>Google e Maps</span><i>✦</i><span>Portugal e Brasil</span><i>✦</i><span>Consultoria</span><i>✦</i><span>Mais clientes</span><i>✦</i><span>Clientes que voltam</span><i>✦</i><span>Google e Maps</span><i>✦</i><span>Portugal e Brasil</span><i>✦</i><span>Consultoria</span><i>✦</i></div><div class="track"><span>Mais clientes</span><i>✦</i><span>Clientes que voltam</span><i>✦</i><span>Google e Maps</span><i>✦</i><span>Portugal e Brasil</span><i>✦</i><span>Consultoria</span><i>✦</i><span>Mais clientes</span><i>✦</i><span>Clientes que voltam</span><i>✦</i><span>Google e Maps</span><i>✦</i><span>Portugal e Brasil</span><i>✦</i><span>Consultoria</span><i>✦</i></div></div>
+    </div>
+    </div>
+
+    <div class="hero-txt rv in" style="transition-delay: 0ms;">
+      <div class="eyebrow">Estrategista digital para PME</div>
+      <h1 class="logo-nome" aria-label="Rafael Calderaro"><svg aria-hidden="true"><use href="#logo"></use></svg><span aria-hidden="true">rafaelcalderaro</span></h1>
+      <p class="lead">Ajudo a sua empresa a <em>conquistar clientes pela internet</em>, vender mais e fazer cada cliente voltar.</p>
+    </div>
+
+    <div class="sec rv in" style="transition-delay: 70ms;">
+      <div class="eyebrow">Escolha o seu caminho</div>
+      <h2 class="h2">Qual é o seu perfil?</h2>
+      <div class="tiles">
+        <a class="tile biz" href="#empresa" data-nav="empresa">
+          <span class="tag"><i aria-hidden="true"></i>Comece aqui</span>
+          <span class="art" aria-hidden="true"><svg viewBox="18 22 206 150">
+            <g class="ln" stroke="#1A0A00" stroke-width="4"><path d="M30 78 40 56h88l10 22"></path><path d="M30 78a12 12 0 0 0 27 0 12 12 0 0 0 27 0 12 12 0 0 0 27 0 12 12 0 0 0 27 0"></path><path d="M38 92v70h92V92"></path><path d="M72 162v-34h24v34"></path><path d="M24 162h196" stroke-opacity=".5"></path></g>
+            <rect class="bar-g" x="152" y="128" width="16" height="34" rx="3" fill="#1A0A00" fill-opacity=".85"></rect><rect class="bar-g b2" x="176" y="106" width="16" height="56" rx="3" fill="#1A0A00" fill-opacity=".85"></rect><rect class="bar-g b3" x="200" y="80" width="16" height="82" rx="3" fill="#1A0A00"></rect>
+            <path class="ln trend" d="M150 104 176 84 196 92 216 52" stroke="#FFFFFF" stroke-width="4"></path><path class="ln" d="M204 50h13v13" stroke="#FFFFFF" stroke-width="4"></path>
+          </svg></span>
+          <span class="t"><span class="ln1">Tenho uma</span><span class="ln1">empresa <span class="go" aria-hidden="true"><svg><use href="#i-arrow"></use></svg></span></span></span>
+          <span class="s"><span class="ln1">Conquiste clientes</span><span class="ln1">pela internet.</span></span>
+        </a>
+        <a class="tile dig" href="#digital" data-nav="digital">
+          <span class="art" aria-hidden="true"><svg viewBox="14 30 212 154">
+            <path class="ln flow" d="M150 74 196 46" stroke="#FFB347" stroke-width="2.5"></path><path class="ln flow" d="M158 104 210 106" stroke="#FFB347" stroke-width="2.5"></path><path class="ln flow" d="M150 132 192 166" stroke="#FFB347" stroke-width="2.5"></path>
+            <circle class="node n1" cx="200" cy="44" r="9" fill="#FF7A00"></circle><circle class="node n2" cx="214" cy="106" r="8" fill="#FFB347"></circle><circle class="node n3" cx="196" cy="168" r="8" fill="#FFB347"></circle>
+            <g class="ln" stroke="currentColor" stroke-width="4"><rect x="34" y="58" width="116" height="80" rx="7"></rect><path d="M20 152h144l-8 10H28z"></path></g>
+            <rect class="type t1" x="48" y="76" width="62" height="7" rx="3.5" fill="#FF7A00"></rect><rect class="type t2" x="48" y="92" width="84" height="7" rx="3.5" fill="currentColor" fill-opacity=".5"></rect><rect class="type t3" x="48" y="108" width="50" height="7" rx="3.5" fill="currentColor" fill-opacity=".5"></rect>
+          </svg></span>
+          <span class="t"><span class="ln1">Quero trabalhar</span><span class="ln1">no digital <span class="go" aria-hidden="true"><svg><use href="#i-arrow"></use></svg></span></span></span>
+          <span class="s"><span class="ln1">Aprenda a trabalhar</span><span class="ln1">pela internet.</span></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="about rv in" style="transition-delay: 140ms;">
+      <div class="pic"><img src="https://calderaro.appbio.pro/rafa-sobre-v4.webp" alt="Rafael Calderaro sentado e a sorrir" width="894" height="900"><span class="cap"><svg class="flag" aria-hidden="true"><use href="#f-pt"></use></svg>A trabalhar com PME em Portugal</span></div>
+      <div>
+        <div class="eyebrow">Quem sou</div>
+        <h2 class="h2">Consultor, <em>não agência.</em></h2>
+        <p>Estudo como o seu cliente descobre, decide, compra e volta a comprar. Depois, organizo a sua empresa para <b>vender mais e melhor</b>.</p>
+      </div>
+    </div>
+
+    <footer class="ft"><a href="https://appbio.pro/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 2c21 0 30 9 30 30s-9 30-30 30S2 53 2 32 11 2 32 2z" fill="currentColor"></path><rect x="16" y="17" width="16" height="7" rx="3.5" fill="var(--bg)"></rect><rect x="16" y="28.5" width="23" height="7" rx="3.5" fill="var(--bg)"></rect><rect x="16" y="40" width="32" height="7" rx="3.5" fill="#FF5C1A"></rect></svg><span>© 2026 · App criado por <b>AppBio</b></span></a></footer>
+  </section>
+
+  <!-- ===================== EMPRESA ===================== -->
+  <section class="screen" id="s-empresa" aria-label="Tenho uma empresa" hidden="">
+    <header class="bar sub">
+      <button class="ib back" type="button" data-back="" aria-label="Voltar"><svg aria-hidden="true"><use href="#i-back"></use></svg></button><a class="wa" data-wa="hello" href="https://wa.me/351920145060?text=Ol%C3%A1%20Rafael!%20Vim%20do%20Instagram." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"></use></svg><span class="wl">Falar comigo</span></a>
+      <a class="ib site" href="https://rafaelcalderaro.com/" target="_blank" rel="noopener" aria-label="Site rafaelcalderaro.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg></a>
+      <a class="ib" href="https://www.instagram.com/orafacalderaro/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"></circle></svg></a>
+      <a class="ib" href="https://www.linkedin.com/in/orafacalderaro/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21H9.5V9.75Z"></path></svg></a>
+      <span class="sp"></span>
+      <button class="ib theme" type="button" aria-label="Mudar para modo claro" aria-pressed="true">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"></path></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+      </button>
+    </header>
+    <div class="intro rv">
+      <div class="eyebrow">Para a sua empresa</div>
+      <h2 class="h2">Estratégias para <em>conquistar clientes</em> pela internet.</h2>
+    </div>
+    <div class="cards">
+      <a class="card or rv" id="c-raiox" href="https://rafaelcalderaro.com/raio-x-digital/?utm_source=instagram&amp;utm_medium=link-na-bio" target="_blank" rel="noopener">
+        <span class="obj" aria-hidden="true"><svg viewBox="0 0 120 120"><ellipse cx="62" cy="110" rx="34" ry="5" fill="#000" opacity=".2"></ellipse><path d="M76 76 100 100" stroke="url(#g-cream)" stroke-width="15" stroke-linecap="round"></path><circle cx="52" cy="52" r="33" fill="rgba(255,255,255,.25)" stroke="url(#g-cream)" stroke-width="11"></circle><rect class="bar-g" x="36" y="50" width="8" height="18" rx="2.5" fill="#1A0A00"></rect><rect class="bar-g b2" x="48" y="42" width="8" height="26" rx="2.5" fill="#1A0A00"></rect><rect class="bar-g b3" x="60" y="34" width="8" height="34" rx="2.5" fill="#1A0A00"></rect><ellipse cx="40" cy="33" rx="9" ry="4" fill="#fff" opacity=".7" transform="rotate(-30 40 33)"></ellipse></svg></span>
+        <span class="lbl">Saiba o que fazer</span>
+        <h3>Raio-X Digital</h3>
+        <p>Analiso todos os seus canais digitais, reunimos 1 hora e recebe um plano de ação prático.</p>
+        <span class="foot"><span class="pill">€100</span><span class="arrow" aria-hidden="true"><svg><use href="#i-arrow"></use></svg></span></span>
+      </a>
+      <a class="card or rv" id="c-presenca" href="https://rafaelcalderaro.com/presenca-local/?utm_source=instagram&amp;utm_medium=link-na-bio" target="_blank" rel="noopener">
+        <span class="obj" aria-hidden="true"><svg viewBox="0 0 120 120"><ellipse cx="62" cy="110" rx="34" ry="5" fill="#000" opacity=".2"></ellipse><path d="M60 8c-23 0-40 17-40 39 0 28 40 63 40 63s40-35 40-63C100 25 83 8 60 8z" fill="url(#g-cream)"></path><circle cx="60" cy="46" r="17" fill="#F25C05"></circle><path d="m60 36 3 6.5 7 .8-5.2 4.8 1.4 7L60 51.6l-6.2 3.5 1.4-7-5.2-4.8 7-.8z" fill="#FFF7EC"></path><ellipse cx="42" cy="26" rx="10" ry="4" fill="#fff" opacity=".75" transform="rotate(-35 42 26)"></ellipse></svg></span>
+        <h3>Presença Local</h3>
+        <p>Deixo a sua empresa em destaque no Google e no Maps, com link na bio personalizado e site próprio.</p>
+        <span class="foot"><span class="pill">€197</span><span class="arrow" aria-hidden="true"><svg><use href="#i-arrow"></use></svg></span></span>
+      </a>
+      <a class="card dk rv" href="https://rafaelcalderaro.com/metodo-loop/?utm_source=instagram&amp;utm_medium=link-na-bio" target="_blank" rel="noopener">
+        <span class="obj" aria-hidden="true"><svg viewBox="0 0 120 120"><ellipse cx="62" cy="110" rx="34" ry="5" fill="#000" opacity=".2"></ellipse><g style="transform-origin:60px 60px;animation:gira 14s linear infinite"><circle cx="46" cy="60" r="27" fill="none" stroke="url(#g-or)" stroke-width="13"></circle><circle cx="74" cy="60" r="27" fill="none" stroke="url(#g-cream)" stroke-width="13"></circle><path d="M65.8 42.6A27 27 0 0 1 73 60" fill="none" stroke="url(#g-or)" stroke-width="13" stroke-linecap="round"></path></g></svg></span>
+        <span class="lbl">Programa completo</span>
+        <h3>Método Loop</h3>
+        <p>Em 6 meses, implemento na sua empresa um método para atrair mais clientes, vender mais a cada um e <span class="nw">fazê-los</span> voltar e indicar.</p>
+        <span class="foot"><span class="pill">6 meses</span><span class="arrow" aria-hidden="true"><svg><use href="#i-arrow"></use></svg></span></span>
+      </a>
+      <button class="card dk rv" type="button" id="open-svc" aria-haspopup="dialog" aria-controls="sh-svc">
+        <span class="obj" aria-hidden="true"><svg viewBox="0 0 120 120"><ellipse cx="62" cy="110" rx="34" ry="5" fill="#000" opacity=".2"></ellipse><path d="M60 92 16 74v8l44 18 44-18v-8z" fill="#8A3300"></path><path d="M60 92 16 74l44-18 44 18z" fill="#B54300"></path><path d="M60 72 16 54v7l44 18 44-18v-7z" fill="#C24A00"></path><path d="M60 72 16 54l44-18 44 18z" fill="url(#g-or)"></path><path d="M60 52 16 34v7l44 18 44-18v-7z" fill="#E8B98A"></path><path d="M60 52 16 34l44-18 44 18z" fill="url(#g-cream)"></path></svg></span>
+        <h3>Mais serviços</h3>
+        <p>Anúncios, site profissional e Google em destaque, à medida do que precisa.</p>
+        <span class="foot"><span class="pill">Ver os 4 serviços</span><span class="arrow" aria-hidden="true"><svg><use href="#i-arrow"></use></svg></span></span>
+      </button>
+    </div>
+    <footer class="ft"><a href="https://appbio.pro/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 2c21 0 30 9 30 30s-9 30-30 30S2 53 2 32 11 2 32 2z" fill="currentColor"></path><rect x="16" y="17" width="16" height="7" rx="3.5" fill="var(--bg)"></rect><rect x="16" y="28.5" width="23" height="7" rx="3.5" fill="var(--bg)"></rect><rect x="16" y="40" width="32" height="7" rx="3.5" fill="#FF5C1A"></rect></svg><span>© 2026 · App criado por <b>AppBio</b></span></a></footer>
+  </section>
+
+  <!-- ===================== DIGITAL ===================== -->
+  <section class="screen" id="s-digital" aria-label="Quero trabalhar no digital" hidden="">
+    <header class="bar sub">
+      <button class="ib back" type="button" data-back="" aria-label="Voltar"><svg aria-hidden="true"><use href="#i-back"></use></svg></button><a class="wa" data-wa="hello" href="https://wa.me/351920145060?text=Ol%C3%A1%20Rafael!%20Vim%20do%20Instagram." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"></use></svg><span class="wl">Falar comigo</span></a>
+      <a class="ib site" href="https://rafaelcalderaro.com/" target="_blank" rel="noopener" aria-label="Site rafaelcalderaro.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg></a>
+      <a class="ib" href="https://www.instagram.com/orafacalderaro/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"></circle></svg></a>
+      <a class="ib" href="https://www.linkedin.com/in/orafacalderaro/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21H9.5V9.75Z"></path></svg></a>
+      <span class="sp"></span>
+      <button class="ib theme" type="button" aria-label="Mudar para modo claro" aria-pressed="true">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"></path></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+      </button>
+    </header>
+    <div class="intro rv">
+      <div class="eyebrow">Quero trabalhar no digital</div>
+      <h2 class="h2">Torne-se um <em>profissional da internet.</em></h2>
+      <p class="sub">Aprenda com quem já está há uma década no mercado.</p>
+    </div>
+    <div class="cards">
+      <a class="card or rv" href="https://rafaelcalderaro.com/trabalhar-online/?utm_source=instagram&amp;utm_medium=link-na-bio" target="_blank" rel="noopener">
+        <span class="obj" aria-hidden="true"><svg viewBox="0 0 120 120"><ellipse cx="62" cy="110" rx="34" ry="5" fill="#000" opacity=".2"></ellipse><circle cx="60" cy="58" r="42" fill="url(#g-cream)"></circle><circle cx="60" cy="58" r="32" fill="none" stroke="#1A0A00" stroke-opacity=".15" stroke-width="2"></circle><g style="transform-origin:60px 58px;animation:agulha 4s ease-in-out infinite"><path d="M60 28 70 58 60 88 50 58Z" fill="#1A0A00"></path><path d="M60 28 70 58 50 58Z" fill="#F25C05"></path></g><circle cx="60" cy="58" r="5" fill="#FFF7EC"></circle><ellipse cx="40" cy="34" rx="10" ry="4" fill="#fff" opacity=".8" transform="rotate(-35 40 34)"></ellipse></svg></span>
+        <h3>Consultoria</h3>
+        <p>Em 1 hora percebo o seu momento e <span class="nw">mostro-lhe</span> o caminho mais viável para viver da internet.</p>
+        <span class="foot"><span class="pill">€100</span><span class="arrow" aria-hidden="true"><svg><use href="#i-arrow"></use></svg></span></span>
+      </a>
+      <a class="card dk rv" href="https://rafaelcalderaro.com/trabalhar-online/?utm_source=instagram&amp;utm_medium=link-na-bio" target="_blank" rel="noopener">
+        <span class="obj" aria-hidden="true"><svg viewBox="0 0 120 120"><ellipse cx="62" cy="110" rx="34" ry="5" fill="#000" opacity=".2"></ellipse><rect x="12" y="78" width="32" height="28" rx="6" fill="#B54300"></rect><rect x="44" y="58" width="32" height="48" rx="6" fill="url(#g-or)"></rect><rect x="76" y="38" width="32" height="68" rx="6" fill="url(#g-cream)"></rect><path d="M92 38V12" stroke="#FFD9B0" stroke-width="4" stroke-linecap="round"></path><path d="M92 13h22l-6 7 6 7H92z" fill="#FF7A00" style="transform-origin:92px 20px;animation:bandeira 2.4s ease-in-out infinite"></path></svg></span>
+        <span class="lbl">Acompanhamento</span>
+        <h3>Mentoria</h3>
+        <p><span class="nw">Mostro-lhe</span> o caminho e <span class="nw">acompanho-o</span> de perto, <span class="nw">passo a passo</span>, durante 3 meses.</p>
+        <span class="foot"><span class="pill">3 meses</span><span class="arrow" aria-hidden="true"><svg><use href="#i-arrow"></use></svg></span></span>
+      </a>
+    </div>
+    <footer class="ft"><a href="https://appbio.pro/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 2c21 0 30 9 30 30s-9 30-30 30S2 53 2 32 11 2 32 2z" fill="currentColor"></path><rect x="16" y="17" width="16" height="7" rx="3.5" fill="var(--bg)"></rect><rect x="16" y="28.5" width="23" height="7" rx="3.5" fill="var(--bg)"></rect><rect x="16" y="40" width="32" height="7" rx="3.5" fill="#FF5C1A"></rect></svg><span>© 2026 · App criado por <b>AppBio</b></span></a></footer>
+  </section>
+
+</div>
+
+<!-- folha: mais serviços -->
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sh-svc" role="dialog" aria-modal="true" aria-labelledby="sh-svc-t"><div class="wrap">
+  <div class="grab"></div>
+  <h3 id="sh-svc-t">Mais serviços</h3>
+  <p class="sub">Toque num serviço para ver os detalhes no site.</p>
+  <div id="svc-list"><a class="svc" href="https://rafaelcalderaro.com/presenca-local/?utm_source=instagram&amp;utm_medium=link-na-bio#versoes" target="_blank" rel="noopener"><span class="ck"><svg><use href="#i-check"></use></svg></span><span><b>Presença Local com Anúncios</b><em>A sua empresa em destaque no Google e no Maps, com link na bio personalizado e profissional, site próprio e 3 meses de anúncios para trazer novos clientes.</em></span><svg class="wa-i" aria-hidden="true"><use href="#i-arrow"></use></svg></a><a class="svc" href="https://rafaelcalderaro.com/site-profissional/?utm_source=instagram&amp;utm_medium=link-na-bio" target="_blank" rel="noopener"><span class="ck"><svg><use href="#i-check"></use></svg></span><span><b>Site profissional</b><em>Site completo e profissional, preparado para aparecer no Google e transmitir confiança.</em></span><svg class="wa-i" aria-hidden="true"><use href="#i-arrow"></use></svg></a><a class="svc" href="https://rafaelcalderaro.com/gestao-de-anuncios/?utm_source=instagram&amp;utm_medium=link-na-bio" target="_blank" rel="noopener"><span class="ck"><svg><use href="#i-check"></use></svg></span><span><b>Gestão de anúncios</b><em>Anúncios no Google, Instagram, Facebook ou TikTok, com relatório mensal dos resultados e melhorias contínuas.</em></span><svg class="wa-i" aria-hidden="true"><use href="#i-arrow"></use></svg></a><a class="svc" href="https://rafaelcalderaro.com/presenca-local/?utm_source=instagram&amp;utm_medium=link-na-bio#versoes" target="_blank" rel="noopener"><span class="ck"><svg><use href="#i-check"></use></svg></span><span><b>Google Maps + Kit de avaliações</b><em>O seu perfil no Google profissional e em destaque no Maps, com um kit para os clientes deixarem avaliações.</em></span><svg class="wa-i" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+  <button class="close" type="button" id="close-svc">Fechar</button>
+</div></div>
+
+<script>
+(function(){
+  document.documentElement.classList.add("js");
+  /* ===== textos e links: edite aqui ===== */
+  var WHATSAPP = "351920145060";
+  var HI = "Olá Rafael! Vim do Instagram";
+  var MSG = {
+    hello: ".",
+    raiox: " e quero fazer o Raio-X Digital com plano de ação.",
+    presenca: " e quero saber mais sobre a Presença Local.",
+    digConsult: " e quero marcar a consultoria para trabalhar online.",
+    mentoria: " e quero saber mais sobre a mentoria para trabalhar online.",
+    svc: " e quero saber mais sobre o serviço: "
+  };
+  var SERVICOS = [
+    {n:"Presença Local com Anúncios", u:"presenca-local/#versoes", d:"A sua empresa em destaque no Google e no Maps, com link na bio personalizado e profissional, site próprio e 3 meses de anúncios para trazer novos clientes."},
+    {n:"Site profissional", u:"site-profissional/", d:"Site completo e profissional, preparado para aparecer no Google e transmitir confiança."},
+    {n:"Gestão de anúncios", u:"gestao-de-anuncios/", d:"Anúncios no Google, Instagram, Facebook ou TikTok, com relatório mensal dos resultados e melhorias contínuas."},
+    {n:"Google Maps + Kit de avaliações", u:"presenca-local/#versoes", d:"O seu perfil no Google profissional e em destaque no Maps, com um kit para os clientes deixarem avaliações."}
+  ];
+
+  var $ = function(s){return document.querySelector(s);};
+  function wa(t){return "https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(t);}
+  document.querySelectorAll("[data-wa]").forEach(function(a){a.href = wa(HI + MSG[a.getAttribute("data-wa")]);});
+  $("#svc-list").innerHTML = SERVICOS.map(function(s){
+    var lk=s.u.split("#"); return '<a class="svc" href="https://rafaelcalderaro.com/'+lk[0]+'?utm_source=instagram&utm_medium=link-na-bio'+(lk[1]?'#'+lk[1]:'')+'" target="_blank" rel="noopener"><span class="ck"><svg><use href="#i-check"/></svg></span><span><b>'+s.n+'</b><em>'+s.d+'</em></span><svg class="wa-i" aria-hidden="true"><use href="#i-arrow"/></svg></a>';
+  }).join("");
+
+  /* ===== tema: escuro por defeito, botão para o claro ===== */
+  var root=document.documentElement, tbs=document.querySelectorAll(".theme");
+  function setTheme(t,save){ root.setAttribute("data-theme",t); var d=t==="dark"; tbs.forEach(function(tb){ tb.setAttribute("aria-pressed",d?"true":"false"); tb.setAttribute("aria-label",d?"Mudar para modo claro":"Mudar para modo escuro"); }); var m=document.querySelector('meta[name="theme-color"]'); if(m) m.setAttribute("content",d?"#0B0B0C":"#F3F2EF"); if(save){ try{ localStorage.setItem("rc-tema",t); }catch(e){} } }
+  var saved=null; try{ saved=localStorage.getItem("rc-tema"); }catch(e){}
+  setTheme(saved==="light"?"light":"dark", false);
+  tbs.forEach(function(tb){ tb.addEventListener("click", function(){ setTheme(root.getAttribute("data-theme")==="dark"?"light":"dark", true); }); });
+
+  /* ===== entradas ao aparecer no ecrã ===== */
+  var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); },{rootMargin:"0px 0px -8% 0px"}) : null;
+  function watch(scope){ (scope||document).querySelectorAll(".rv:not(.in)").forEach(function(el,i){ el.style.transitionDelay=Math.min(i*70,280)+"ms"; if(io) io.observe(el); else el.classList.add("in"); }); }
+  requestAnimationFrame(function(){ $("#stage").classList.add("go"); });
+
+  /* ===== navegação entre ecrãs ===== */
+  var screens = {home:$("#s-home"), empresa:$("#s-empresa"), digital:$("#s-digital")};
+  var current = "home";
+  var HL = {"raio-x":"c-raiox", consultoria:"c-raiox", presenca:"c-presenca"};
+  function route(h){
+    h = (h||"").replace("#","");
+    if(h==="pme") h="empresa";
+    var hl = HL[h] || null;
+    if(hl) h="empresa";
+    if(!screens[h]) h="home";
+    return {name:h, hl:hl};
+  }
+  function show(r, animate){
+    var prev = current;
+    Object.keys(screens).forEach(function(k){screens[k].hidden = k!==r.name;});
+    var el = screens[r.name];
+    if(animate && prev!==r.name){
+      el.classList.remove("enter-r","enter-l"); void el.offsetWidth;
+      el.classList.add(r.name==="home" ? "enter-l" : "enter-r");
+      window.scrollTo(0,0);
+    }
+    watch(el);
+    document.querySelectorAll(".card.hl").forEach(function(x){ x.classList.remove("hl"); });
+    if(r.hl){ var c = document.getElementById(r.hl); c.classList.add("hl"); setTimeout(function(){ c.scrollIntoView({behavior:"smooth", block:"center"}); }, 200); }
+    current = r.name;
+  }
+  function go(name){
+    var r = route(name==="home" ? "" : name);
+    try{
+      if(name==="home") history.pushState(null,"",location.pathname+location.search);
+      else if(location.hash!=="#"+name) history.pushState(null,"","#"+name);
+    }catch(e){}
+    show(r, true);
+  }
+  document.addEventListener("click", function(e){
+    var n = e.target.closest("[data-nav]");
+    if(n){ e.preventDefault(); go(n.getAttribute("data-nav")); return; }
+    if(e.target.closest("[data-back]")){ go("home"); }
+  });
+  function sync(){ var r=route(location.hash); if(r.name!==current || r.hl) show(r, true); }
+  window.addEventListener("hashchange", sync);
+  window.addEventListener("popstate", sync);
+  show(route(location.hash), false);
+
+  /* ===== folha dos serviços ===== */
+  var sheet=$("#sh-svc"), scrim=$("#scrim"), opener=$("#open-svc");
+  function openSheet(){ sheet.classList.add("on"); scrim.classList.add("on"); opener.setAttribute("aria-expanded","true"); setTimeout(function(){ var f=sheet.querySelector("a,button"); if(f) f.focus({preventScroll:true}); }, 350); }
+  function closeSheet(){ sheet.classList.remove("on"); scrim.classList.remove("on"); opener.setAttribute("aria-expanded","false"); opener.focus({preventScroll:true}); }
+  opener.addEventListener("click", openSheet);
+  $("#close-svc").addEventListener("click", closeSheet);
+  scrim.addEventListener("click", closeSheet);
+  document.addEventListener("keydown", function(e){ if(e.key==="Escape" && sheet.classList.contains("on")) closeSheet(); });
+})();
+</script>
+
+
+
+
+  <script>
+    window.__IMPERIO_SITE_META__ = {"slug":"rafael-calderaro-links","title":"Rafael Calderaro · Links","originalUrl":"https://calderaro.appbio.pro/","githubUrl":"https://github.com/vsugamele/imperio-swipefile/tree/main/sites/rafael-calderaro-links","mode":"live-dom-clone","dissection":{"pagina":{"tipo_pagina":"lp","headline":"rafaelcalderaro","mecanismo":"Qual é o seu perfil?","por_que_converte":"Abre com promessa específica (\"rafaelcalderaro\") e CTAs diretos (Falar comigo / Comece aqui Tenho uma empresa Conquiste clientes pela internet. / Quero trabalhar no digital Aprenda a trabalhar pela internet.).","oferta":{"produto":"Rafael Calderaro · Links","preco":"Consultar na oferta","ancoragem":"","garantia":"Conforme oferta"},"provas":["Estrutura visual, posicionamento e blocos originais preservados 1:1","Bloco de prova/argumento: Consultor, não agência."],"objecoes_tratadas":["Clareza imediata de posicionamento e próximo passo","Redução de atrito visual até o CTA principal"],"ctas":["Falar comigo","Comece aqui Tenho uma empresa Conquiste clientes pela internet.","Quero trabalhar no digital Aprenda a trabalhar pela internet.","© 2026 · App criado por AppBio"],"secoes":[{"ordem":1,"tipo":"hero","titulo":"rafaelcalderaro","funcao":"Abertura, proposta de valor e qualificação imediata","trecho":"Falar comigo +500 empresas atendidas Portugal e Brasil +10 anos no digital RAIO-X DIGITAL ✦ PRESENÇA LOCAL ✦ MÉTODO LOOP ✦ SITES ✦ ANÚNCIOS ✦ MENTORIA ✦ RAIO-X DIGITAL ✦ PRESENÇA LOCAL ✦ MÉTODO LOOP ✦ SITES ✦ ANÚNCIOS ✦ MENTORIA ✦ RAIO-X DIGITAL ✦ PRESENÇA LOCAL ✦ MÉTODO LOOP ✦ SITES ✦ ANÚNCIOS ✦ MENTORIA ✦ RAIO-X DIGI"},{"ordem":3,"tipo":"oferta","titulo":"Estratégias para conquistar clientes pela internet.","funcao":"Argumentação, prova visual e oferta","trecho":"Falar comigo Para a sua empresa Estratégias para conquistar clientes pela internet. Saiba o que fazer Raio-X Digital Analiso todos os seus canais digitais, reunimos 1 hora e recebe um plano de ação prático. €100 Presença Local Deixo a sua empresa em destaque no Google e no Maps, com link na bio personalizado e site pró"},{"ordem":5,"tipo":"oferta","titulo":"Torne-se um profissional da internet.","funcao":"Argumentação, prova visual e oferta","trecho":"Falar comigo Quero trabalhar no digital Torne-se um profissional da internet. Aprenda com quem já está há uma década no mercado. Consultoria Em 1 hora percebo o seu momento e mostro-lhe o caminho mais viável para viver da internet. €100 Acompanhamento Mentoria Mostro-lhe o caminho e acompanho-o de perto, passo a passo,"}]},"copy":{"gancho":"rafaelcalderaro","promessa":"Qual é o seu perfil?","mecanismo":"Consultor, não agência.","prova":"Estratégias para conquistar clientes pela internet. · Torne-se um profissional da internet.","cta":"Falar comigo"},"editorial":{"formato":"landing_page","temperatura_trafego":"morno_frio","nivel_consciencia":"Consciente da Solução (C3)"},"dissecado_em":"2026-12-02T17:29:15.422Z"}};
+  </script>
+  <script src="/assets/imperio-animation-engine.js" defer></script>
+</body></html>

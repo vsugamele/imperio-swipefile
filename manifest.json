@@ -4600,5 +4600,47 @@
     "htmlBytes": 1380655,
     "vercelUrl": "https://imperio-swipefile.vercel.app/nome-chiclete-bifi/#painel",
     "githubUrl": "https://github.com/vsugamele/imperio-swipefile/tree/main/sites/nome-chiclete-bifi"
+  },
+  {
+    "slug": "agenciamesa8-restauracao",
+    "title": "Marketing para Restaurantes e Restauração em Portugal | Mesa8",
+    "originalUrl": "https://agenciamesa8.com/",
+    "siteIds": [
+      "014aa324-f323-4711-b05f-755ffbcb8146"
+    ],
+    "mode": "live-dom-clone",
+    "statusLabel": "⚡ Clone 1:1 DOM + Animações",
+    "category": "📈 Marketing Direto & Funis",
+    "htmlBytes": 67141,
+    "vercelUrl": "https://imperio-swipefile.vercel.app/agenciamesa8-restauracao/",
+    "githubUrl": "https://github.com/vsugamele/imperio-swipefile/tree/main/sites/agenciamesa8-restauracao"
+  },
+  {
+    "slug": "rafael-calderaro-links",
+    "title": "Rafael Calderaro · Links",
+    "originalUrl": "https://calderaro.appbio.pro/",
+    "siteIds": [
+      "23d330ef-0232-4ec9-b1a8-26d3afd64b01"
+    ],
+    "mode": "live-dom-clone",
+    "statusLabel": "⚡ Clone 1:1 DOM + Animações",
+    "category": "🇧🇷 Infoprodutos & LPs",
+    "htmlBytes": 77590,
+    "vercelUrl": "https://imperio-swipefile.vercel.app/rafael-calderaro-links/",
+    "githubUrl": "https://github.com/vsugamele/imperio-swipefile/tree/main/sites/rafael-calderaro-links"
+  },
+  {
+    "slug": "swiper-black-diamond-2026",
+    "title": "SWIPER BLACK DIAMOND 2026",
+    "originalUrl": "https://swiper.com.br/black-swiper/",
+    "siteIds": [
+      "4669a4a3-7e51-42e0-8df8-24b4ab83bb36"
+    ],
+    "mode": "live-dom-clone",
+    "statusLabel": "⚡ Clone 1:1 DOM + Animações",
+    "category": "📈 Marketing Direto & Funis",
+    "htmlBytes": 42101,
+    "vercelUrl": "https://imperio-swipefile.vercel.app/swiper-black-diamond-2026/",
+    "githubUrl": "https://github.com/vsugamele/imperio-swipefile/tree/main/sites/swiper-black-diamond-2026"
   }
 ]

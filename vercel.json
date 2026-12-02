@@ -3925,6 +3925,42 @@
     {
       "source": "/nome-chiclete-bifi/:path*",
       "destination": "/sites/nome-chiclete-bifi/:path*"
+    },
+    {
+      "source": "/agenciamesa8-restauracao",
+      "destination": "/sites/agenciamesa8-restauracao/index.html"
+    },
+    {
+      "source": "/agenciamesa8-restauracao/",
+      "destination": "/sites/agenciamesa8-restauracao/index.html"
+    },
+    {
+      "source": "/agenciamesa8-restauracao/:path*",
+      "destination": "/sites/agenciamesa8-restauracao/:path*"
+    },
+    {
+      "source": "/rafael-calderaro-links",
+      "destination": "/sites/rafael-calderaro-links/index.html"
+    },
+    {
+      "source": "/rafael-calderaro-links/",
+      "destination": "/sites/rafael-calderaro-links/index.html"
+    },
+    {
+      "source": "/rafael-calderaro-links/:path*",
+      "destination": "/sites/rafael-calderaro-links/:path*"
+    },
+    {
+      "source": "/swiper-black-diamond-2026",
+      "destination": "/sites/swiper-black-diamond-2026/index.html"
+    },
+    {
+      "source": "/swiper-black-diamond-2026/",
+      "destination": "/sites/swiper-black-diamond-2026/index.html"
+    },
+    {
+      "source": "/swiper-black-diamond-2026/:path*",
+      "destination": "/sites/swiper-black-diamond-2026/:path*"
     }
   ]
 }
